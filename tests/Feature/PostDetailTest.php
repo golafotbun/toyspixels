@@ -110,21 +110,26 @@ class PostDetailTest extends TestCase
         $this->assertEquals(5, $post5BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/6fjGPnW3uz', $post5BySlug['affiliate_url']);
 
-        $this->assertCount(5, PostService::filterByTag('topproduk'));
+        $post6BySlug = PostService::findBySlug('post-6');
+        $this->assertNotNull($post6BySlug);
+        $this->assertEquals(6, $post6BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/6q2gdnN6ym', $post6BySlug['affiliate_url']);
+
+        $this->assertCount(6, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
-        $this->assertCount(4, PostService::filterByTag('collectibles'));
-        $this->assertCount(1, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(5, PostService::filterByTag('semuaproduk'));
-        $this->assertCount(4, PostService::filterByTag('katalogmainan'));
+        $this->assertCount(5, PostService::filterByTag('collectibles'));
+        $this->assertCount(2, PostService::filterByTag('gamespuzzles'));
+        $this->assertCount(6, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(5, PostService::filterByTag('katalogmainan'));
         $this->assertCount(3, PostService::filterByTag('katalogteknologi'));
-        $this->assertCount(3, PostService::filterByTag('kidstoys'));
+        $this->assertCount(4, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
         $this->assertCount(1, PostService::filterByTag('gadgets'));
         $this->assertCount(1, PostService::filterByTag('gadgetswearables'));
     }
 
     /**
-     * Test /topproduk/post-1, /topproduk/post-2, /topproduk/post-3, /topproduk/post-4, and /topproduk/post-5 redirects to /post/{slug}.
+     * Test /topproduk/post-1..post-6 redirects to /post/{slug}.
      */
     public function test_topproduk_links_directly_to_post_detail(): void
     {
@@ -143,6 +148,9 @@ class PostDetailTest extends TestCase
         $response5 = $this->get('/topproduk/post-5');
         $response5->assertRedirect('/post/post-5');
 
+        $response6 = $this->get('/topproduk/post-6');
+        $response6->assertRedirect('/post/post-6');
+
         $homeResponse = $this->get('/');
         $homeResponse->assertStatus(200);
         $homeContent = $homeResponse->getContent();
@@ -151,6 +159,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-3"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-5"', $homeContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-6"', $homeContent);
 
         $topResponse = $this->get('/topproduk');
         $topResponse->assertStatus(200);
@@ -160,6 +169,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-3"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-5"', $topContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-6"', $topContent);
     }
 
     /**
@@ -241,6 +251,26 @@ class PostDetailTest extends TestCase
         $response->assertSee('Hi-Res Wireless Audio');
         $response->assertSee('images/toys/post-5/1.webp');
         $response->assertSee('images/toys/post-5/8.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+    }
+
+    /**
+     * Test Post 6 detail page loads correctly with all required elements.
+     */
+    public function test_post_6_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-6');
+        $response->assertStatus(200);
+        $response->assertSee('Jurassic World Rebirth Distortus Rex');
+        $response->assertSee('1.399.900');
+        $response->assertSee('https://s.shopee.co.id/6q2gdnN6ym');
+        $response->assertSee('94 Penilaian');
+        $response->assertSee('100% Original Mattel');
+        $response->assertSee('Movie Feature Villain Dino');
+        $response->assertSee('Dynamic Roar & Rampage Sound Effects');
+        $response->assertSee('Full Articulation & Battle Action');
+        $response->assertSee('images/toys/post-6/1.webp');
+        $response->assertSee('images/toys/post-6/5.webp');
         $response->assertDontSee('Beli Langsung di Shopee Official');
     }
 }

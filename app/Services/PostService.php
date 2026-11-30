@@ -809,6 +809,177 @@ class PostService
                 'tags' => 'topproduk, gadgets, semuaproduk, katalogteknologi',
             ],
         ],
+        [
+            'id' => 6,
+            'slug' => 'post-6',
+            'aliases' => ['6', 'post-6', 'post6', 'produk-6', 'jurassic-world-rebirth-distortus-rex', 'jurassic-world-distortus-rex', 'distortus-rex'],
+            'title' => "Jurassic World Rebirth Distortus Rex Rumble'n Rampage - Mainan Action Figure",
+            'display_title' => 'Jurassic World Distortus Rex',
+            'subtitle' => "Action Figure Jurassic World Distortus Rex Rumble'n Rampage dengan Efek Suara Mengaum Dinamis, Artikulasi Penuh, Pahatan Realistis, dan Ukuran Raksasa 56 cm Original Mattel",
+            'category_name' => 'Collectibles & Hobbies',
+            'category_slug' => 'collectibles',
+            'category_url' => 'https://toyspixels.com/collectibles',
+            'age' => '4+ / Kolektor',
+            'type' => 'Action Figure Dino',
+            'age_type' => '4+/Action Figure',
+            'price' => '1.399.900',
+            'raw_price' => 1399900,
+            'original_price' => 'Rp 1.599.000',
+            'discount_badge' => 'CICILAN 0% | 100% ORI MATTEL',
+            'rating' => '4.9',
+            'sold' => '204 Terjual',
+            'reviews_count' => '94',
+            'warranty' => '100% Original Mattel',
+            'image' => 'images/toys/post-6/1.webp',
+            'thumbnail' => 'images/toys/post-6/1.webp',
+            'gallery' => [
+                'images/toys/post-6/1.webp',
+                'images/toys/post-6/2.webp',
+                'images/toys/post-6/3.webp',
+                'images/toys/post-6/4.webp',
+                'images/toys/post-6/5.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/6q2gdnN6ym',
+            'shopee_url' => 'https://s.shopee.co.id/6q2gdnN6ym',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'topproduk',
+            'tags' => [
+                'topproduk',
+                'top produk',
+                'kidstoys',
+                'collectibles',
+                'gamespuzzles',
+                'semuaproduk',
+                'katalogmainan',
+                'produkmainan',
+                'semua',
+                'mainan',
+            ],
+            'post_date' => '2026-11-30',
+            'summary' => "Action figure Jurassic World Rebirth Distortus Rex Rumble'n Rampage original Mattel. Dilengkapi fitur efek suara mengaum & menggeram dinamis, pahatan tekstur kulit otentik, artikulasi gerak dinamis untuk pose pertempuran sengit, serta ukuran jumbo 56 cm siap melengkapi koleksi Jurassic World anak dan kolektor.",
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🦖</span> Movie Feature Villain Dino (Distortus Rex)
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Menghadirkan sosok dinosaurus penjahat paling mengancam dan ikonik dari semesta Jurassic World dengan detail pahatan kulit realistis, warna tajam, dan visual intimidatif.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-red-50/70 border border-red-200">
+            <h4 class="font-black text-red-600 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔊</span> Dynamic Roar &amp; Rampage Sound Effects
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dilengkapi speaker internal dengan efek suara mengaum dan geraman garang yang menggelegar saat diaktifkan, memberikan sensasi pertempuran dinosaurus yang imersif.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>🦾</span> Full Articulation &amp; Battle Action
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Sendi artikulasi fleksibel pada rahang bergigi tajam, lengan, kaki kokoh, dan ekor penyeimbang, memungkinkan beragam pose aksi laga dinosaurus yang dramatis.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🛡️</span> 100% Original Mattel Official Shop
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Jaminan produk asli berlisensi resmi Mattel dalam kemasan baru dan mulus. Material plastik tebal berstandar SNI yang kokoh serta awet untuk permainan aktif anak maupun pajangan kolektor.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>✨</span> Fitur Unggulan Jurassic World Rumble\'n Rampage
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Ukuran Jumbo Spektakuler:</strong> Dimensi panjang mencapai 56 cm dengan tinggi 25 cm, memberikan impresi dinosaurus predator raksasa yang perkasa.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Interaktif &amp; Edukatif:</strong> Merangsang imajinasi anak dalam reka adegan petualangan prasejarah dan pertarungan antar-dinosaurus legendaris.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Kemudahan Transaksi &amp; Cicilan 0%:</strong> Mendukung cicilan fleksibel 24x mulai Rp 58.329/bulan dengan proteksi kerusakan Shopee.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Merek</span>
+                <span class="font-black text-slate-800">Mattel (Jurassic World)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Lini Seri</span>
+                <span class="font-black text-slate-800">Rebirth Feature Dino</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Karakter</span>
+                <span class="font-black text-slate-800">Distortus Rex Rampage</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Fitur Suara</span>
+                <span class="font-black text-emerald-600">Ya (Mengaum &amp; Geram)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dimensi (P x L x T)</span>
+                <span class="font-black text-slate-800">56 x 12 x 25 cm</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Material</span>
+                <span class="font-black text-slate-800">ABS / PVC Tebal &amp; Awet</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kondisi</span>
+                <span class="font-black text-slate-800">Baru (100% Original)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Stok Tersedia</span>
+                <span class="font-black text-slate-800">60 Unit</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Rekomendasi Usia</span>
+                <span class="font-black text-slate-800">4 Tahun ke Atas</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Jaminan</span>
+                <span class="font-black text-emerald-600">100% Original Mattel</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Toko Resmi</span>
+                <span class="font-black text-slate-800">Mattel Official Shop</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Tangerang</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Collectibles & Hobbies / Action Figure',
+                'Judul' => "Jurassic World Rebirth Distortus Rex Rumble'n Rampage - Mainan Action Figure",
+                'Keterangan Judul' => "Action Figure Jurassic World Distortus Rex Rumble'n Rampage dengan Efek Suara Mengaum Dinamis, Artikulasi Penuh, Pahatan Realistis, dan Ukuran Raksasa 56 cm Original Mattel",
+                'Harga' => 'Rp 1.399.900',
+                'harga' => '1.399.900',
+                'Beli Langsung' => 'https://s.shopee.co.id/6q2gdnN6ym',
+                'beli langsung' => 'https://s.shopee.co.id/6q2gdnN6ym',
+                'tags' => 'topproduk, kidstoys, collectibles, gamespuzzles, semuaproduk, katalogmainan',
+            ],
+        ],
     ];
 
     /**

@@ -655,10 +655,13 @@ class CategoryService
                     $pTags = array_map('strtolower', $p['tags'] ?? []);
                     $pCat = strtolower($p['category_slug'] ?? '');
                     return !empty(array_intersect($matchTags, $pTags)) || in_array($pCat, $matchTags);
-                })->map(function ($p) use ($targetTag) {
+                })->sortByDesc(function ($p) {
+                    return $p['post_date'] ?? '2026-11-01';
+                })->values()->map(function ($p) use ($targetTag) {
                     return [
                         'name' => $p['title'],
                         'slug' => $p['slug'],
+                        'post_date' => $p['post_date'] ?? '2026-11-25',
                         'tag' => $targetTag,
                         'tags' => array_merge($p['tags'] ?? [], ['semua', 'mainan']),
                         'specs' => $p['subtitle'] ?? $p['summary'] ?? '',
@@ -673,10 +676,14 @@ class CategoryService
                     ];
                 });
 
-                // 2. Filter produk bawaan di kategori
+                // 2. Filter produk bawaan di kategori (lewati static post-* karena versi dinamis terbaru sudah di-load)
                 $existingProducts = collect($category['products'])->filter(function ($product) use ($matchTags) {
                     $prodTag = strtolower($product['tag'] ?? '');
                     $prodTags = array_map('strtolower', $product['tags'] ?? []);
+                    $slug = $product['slug'] ?? '';
+                    if (str_starts_with($slug, 'post-')) {
+                        return false;
+                    }
                     return in_array($prodTag, $matchTags) || !empty(array_intersect($matchTags, $prodTags));
                 });
 
@@ -714,7 +721,9 @@ class CategoryService
             }
         }
 
-        return $results->unique(fn($p) => $p['slug'] ?? $p['name'])->values();
+        return $results->unique(fn($p) => $p['slug'] ?? $p['name'])
+            ->sortByDesc(fn($p) => $p['post_date'] ?? '2026-11-01')
+            ->values();
     }
 
     /**

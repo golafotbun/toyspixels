@@ -37,6 +37,7 @@ class PostService
             'shopee_url' => 'https://s.shopee.co.id/Lp4WI31xi',
             'tokopedia_url' => 'https://tokopedia.com',
             'tag' => 'topproduk',
+            'post_date' => '2026-11-25',
             'tags' => [
                 'topproduk',
                 'collectibles',
@@ -1161,7 +1162,9 @@ class PostService
      */
     public static function all(): Collection
     {
-        return collect(self::$posts);
+        return collect(self::$posts)->sortByDesc(function ($item) {
+            return $item['post_date'] ?? '2026-11-01';
+        })->values();
     }
 
     /**

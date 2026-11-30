@@ -257,4 +257,46 @@ class CatalogSectionTest extends TestCase
         $items = \App\Services\KatalogService::filterByTag('produkteknologi');
         $this->assertGreaterThanOrEqual(6, count($items));
     }
+
+    /**
+     * Test that Tahap 4 and Tahap 5 showcases order the most recently updated products first.
+     */
+    public function test_tahap_4_and_tahap_5_order_latest_updated_products_first(): void
+    {
+        // 1. Verify KatalogService::all() puts Post 7 at index 0, followed by Post 6, 5, 4, 3, 2, 1
+        $all = \App\Services\KatalogService::all();
+        $this->assertEquals('post-7', $all->first()['slug']);
+        $this->assertEquals('post-6', $all->get(1)['slug']);
+        $this->assertEquals('post-5', $all->get(2)['slug']);
+        $this->assertEquals('post-4', $all->get(3)['slug']);
+        $this->assertEquals('post-3', $all->get(4)['slug']);
+        $this->assertEquals('post-2', $all->get(5)['slug']);
+        $this->assertEquals('post-1', $all->get(6)['slug']);
+
+        // 2. Verify /katalog and /semuaproduk display post-7 before older posts
+        $response = $this->get('/katalog');
+        $response->assertStatus(200);
+        $content = $response->getContent();
+        $pos7 = strpos($content, '/post/post-7');
+        $pos6 = strpos($content, '/post/post-6');
+        $pos1 = strpos($content, '/post/post-1');
+        $this->assertNotFalse($pos7);
+        $this->assertNotFalse($pos6);
+        $this->assertNotFalse($pos1);
+        $this->assertLessThan($pos6, $pos7, 'post-7 should appear before post-6 in /katalog');
+        $this->assertLessThan($pos1, $pos6, 'post-6 should appear before post-1 in /katalog');
+
+        // 3. Verify Tahap 4 Category pages (e.g. /collectibles, /kidstoys, /gamespuzzles) order newest first
+        $collectibles = \App\Services\CategoryService::findBySlug('collectibles');
+        $this->assertEquals('post-7', $collectibles['products'][0]['slug']);
+        $this->assertEquals('post-6', $collectibles['products'][1]['slug']);
+
+        $gamespuzzles = \App\Services\CategoryService::findBySlug('gamespuzzles');
+        $this->assertEquals('post-7', $gamespuzzles['products'][0]['slug']);
+        $this->assertEquals('post-6', $gamespuzzles['products'][1]['slug']);
+
+        $kidstoys = \App\Services\CategoryService::findBySlug('kidstoys');
+        $this->assertEquals('post-7', $kidstoys['products'][0]['slug']);
+        $this->assertEquals('post-6', $kidstoys['products'][1]['slug']);
+    }
 }

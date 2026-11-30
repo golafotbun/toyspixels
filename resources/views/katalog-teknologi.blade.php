@@ -227,114 +227,43 @@
                     </svg>
                 </div>
 
-                <!-- 5 Hanging Cards -->
+                <!-- 5 Hanging Cards (Dinamis Top 5 Produk Teknologi Terupdate) -->
                 <div class="flex items-center justify-between gap-4 sm:gap-5 overflow-x-auto no-scrollbar py-6 px-4 md:px-2 md:overflow-visible">
+                    @php
+                        $heroTopFive = $products->take(5);
+                        $cardConfigs = [
+                            0 => ['rotate' => 'md:[transform:rotate(-6deg)_translateY(12px)]', 'border' => 'border border-slate-200/90', 'badge' => 'TERBARU #1', 'badge_bg' => 'bg-[#1677d2]'],
+                            1 => ['rotate' => 'md:[transform:rotate(-3deg)_translateY(28px)]', 'border' => 'border border-slate-200/90', 'badge' => 'TERBARU #2', 'badge_bg' => 'bg-blue-600'],
+                            2 => ['rotate' => 'md:[transform:rotate(0deg)_translateY(38px)]', 'border' => 'border-2 border-[#1677d2]/60', 'badge' => 'REKOMENDASI', 'badge_bg' => 'bg-[#1677d2]'],
+                            3 => ['rotate' => 'md:[transform:rotate(3deg)_translateY(28px)]', 'border' => 'border border-slate-200/90', 'badge' => 'TERBARU #4', 'badge_bg' => 'bg-blue-600'],
+                            4 => ['rotate' => 'md:[transform:rotate(6deg)_translateY(12px)]', 'border' => 'border border-slate-200/90', 'badge' => 'TERBARU #5', 'badge_bg' => 'bg-purple-600'],
+                        ];
+                    @endphp
 
-                    <!-- CARD 1: Sony PlayStation 5 (Far Left - Tilted Left -6deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(-6deg)_translateY(12px)]">
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-[#E3FF73] shadow-inner"></div>
+                    @foreach($heroTopFive as $hIdx => $hProd)
+                        @php
+                            $cfg = $cardConfigs[$hIdx] ?? $cardConfigs[0];
+                        @endphp
+                        <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative {{ $cfg['rotate'] }}">
+                            <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
+                                <div class="w-2 h-2 rounded-full bg-[#E3FF73] shadow-inner"></div>
+                            </div>
+                            <a href="{{ url('/post/' . $hProd['slug']) }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] {{ $cfg['border'] }} hover:border-[#1677d2] transition-colors text-left group">
+                                <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
+                                    <img src="{{ asset($hProd['thumbnail'] ?? $hProd['image']) }}" alt="{{ $hProd['title'] }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <span class="absolute top-2 left-2 {{ $cfg['badge_bg'] }} text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">{{ $cfg['badge'] }}</span>
+                                </div>
+                                <div class="mt-3 px-1">
+                                    <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight truncate" title="{{ $hProd['title'] }}">
+                                        {{ $hProd['display_title'] ?? \Illuminate\Support\Str::words($hProd['title'], 4, '') }}
+                                    </h3>
+                                    <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
+                                        Rp {{ $hProd['price'] }} • {{ $hProd['category_name'] ?? 'Gadget & Tech' }}
+                                    </p>
+                                </div>
+                            </a>
                         </div>
-                        <a href="{{ url('/post/sony-playstation-5-slim-digital') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/playstation.jpg') }}" alt="Sony PlayStation 5" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-[#1677d2] text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">Console</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight truncate">
-                                    PlayStation 5 Slim
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Rp 7.899.000 • 1TB SSD
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 2: Nintendo Switch OLED (Mid Left - Tilted Left -3deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(-3deg)_translateY(28px)]">
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-[#E3FF73] shadow-inner"></div>
-                        </div>
-                        <a href="{{ url('/post/nintendo-switch-oled-mario-red') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/nintendo.jpg') }}" alt="Nintendo Switch OLED" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-red-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">Nintendo</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight truncate">
-                                    Nintendo Switch OLED
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Rp 4.650.000 • Mario Red
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 3: Apple AirPods Max (Center - Straight 0deg, highlight) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(0deg)_translateY(38px)]">
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-[#E3FF73] shadow-inner"></div>
-                        </div>
-                        <a href="{{ url('/post/apple-airpods-max-wireless-anc') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_18px_40px_rgba(0,0,0,0.13)] border-2 border-[#1677d2]/60 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80" alt="Apple AirPods Max" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-[#1677d2] text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">Audio</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight truncate">
-                                    Apple AirPods Max
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Rp 7.499.000 • Active Noise Cancelling
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 4: Logitech MX Master 3S (Mid Right - Tilted Right +3deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(3deg)_translateY(28px)]">
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-[#E3FF73] shadow-inner"></div>
-                        </div>
-                        <a href="{{ url('/post/logitech-mx-master-3s-ergonomic-mouse') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&auto=format&fit=crop&q=80" alt="Logitech MX Master 3S" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-blue-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">Mouse</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight truncate">
-                                    Logitech MX Master 3S
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Rp 1.399.000 • 8K DPI Sensor
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 5: Keychron Q1 Pro (Far Right - Tilted Right +6deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(6deg)_translateY(12px)]">
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-[#E3FF73] shadow-inner"></div>
-                        </div>
-                        <a href="{{ url('/post/keychron-q1-pro-mechanical-keyboard') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80" alt="Keychron Q1 Pro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-purple-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">Keyboard</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight truncate">
-                                    Keychron Q1 Pro
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Rp 2.199.000 • Aluminium CNC
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
+                    @endforeach
                 </div>
 
             </div>

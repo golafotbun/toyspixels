@@ -152,6 +152,7 @@ class CategoriesSectionTest extends TestCase
         $response->assertSee('data-tag="kidstoys"', escape: false);
         $response->assertSee('Snapzy Mobil RC Off Road 4WD');
         $response->assertSee('Bandai HGBF 1/144 Wing Zero Honoo');
+        $response->assertSee('Hot Wheels Premium Formula 1 2025');
         $response->assertDontSee('data-tag="gamingentertainment"', escape: false);
 
         $response = $this->get('/collectibles');
@@ -160,6 +161,7 @@ class CategoriesSectionTest extends TestCase
         $response->assertSee('Snapzy Mobil RC Off Road 4WD');
         $response->assertSee('Bandai HGBF 1/144 Wing Zero Honoo');
         $response->assertSee('SONY PS5 Playstation 5');
+        $response->assertSee('Hot Wheels Premium Formula 1 2025');
 
         $response = $this->get('/outdoorrc');
         $response->assertStatus(200);

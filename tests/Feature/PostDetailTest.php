@@ -100,19 +100,24 @@ class PostDetailTest extends TestCase
         $this->assertEquals(3, $post3BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/4B1p83lRaY', $post3BySlug['affiliate_url']);
 
-        $this->assertCount(3, PostService::filterByTag('topproduk'));
+        $post4BySlug = PostService::findBySlug('post-4');
+        $this->assertNotNull($post4BySlug);
+        $this->assertEquals(4, $post4BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/7AfX0Dko0S', $post4BySlug['affiliate_url']);
+
+        $this->assertCount(4, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
-        $this->assertCount(3, PostService::filterByTag('collectibles'));
+        $this->assertCount(4, PostService::filterByTag('collectibles'));
         $this->assertCount(1, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(3, PostService::filterByTag('semuaproduk'));
-        $this->assertCount(3, PostService::filterByTag('katalogmainan'));
-        $this->assertCount(1, PostService::filterByTag('katalogteknologi'));
-        $this->assertCount(2, PostService::filterByTag('kidstoys'));
+        $this->assertCount(4, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(4, PostService::filterByTag('katalogmainan'));
+        $this->assertCount(2, PostService::filterByTag('katalogteknologi'));
+        $this->assertCount(3, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
     }
 
     /**
-     * Test /topproduk/post-1, /topproduk/post-2, and /topproduk/post-3 redirects to /post/{slug}.
+     * Test /topproduk/post-1, /topproduk/post-2, /topproduk/post-3, and /topproduk/post-4 redirects to /post/{slug}.
      */
     public function test_topproduk_links_directly_to_post_detail(): void
     {
@@ -125,12 +130,16 @@ class PostDetailTest extends TestCase
         $response3 = $this->get('/topproduk/post-3');
         $response3->assertRedirect('/post/post-3');
 
+        $response4 = $this->get('/topproduk/post-4');
+        $response4->assertRedirect('/post/post-4');
+
         $homeResponse = $this->get('/');
         $homeResponse->assertStatus(200);
         $homeContent = $homeResponse->getContent();
         $this->assertStringContainsString('href="http://localhost:8000/post/post-1"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-2"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-3"', $homeContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $homeContent);
 
         $topResponse = $this->get('/topproduk');
         $topResponse->assertStatus(200);
@@ -138,6 +147,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-1"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-2"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-3"', $topContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $topContent);
     }
 
     /**
@@ -179,6 +189,26 @@ class PostDetailTest extends TestCase
         $response->assertSee('images/toys/post-3/2.webp');
         $response->assertSee('images/toys/post-3/3.webp');
         $response->assertSee('images/toys/post-3/4.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+    }
+
+    /**
+     * Test Post 4 detail page loads correctly with all required elements.
+     */
+    public function test_post_4_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-4');
+        $response->assertStatus(200);
+        $response->assertSee('Hot Wheels Premium Formula 1 2025 Series');
+        $response->assertSee('135.920');
+        $response->assertSee('https://s.shopee.co.id/7AfX0Dko0S');
+        $response->assertSee('273 Penilaian');
+        $response->assertSee('100% Original Hot Wheels');
+        $response->assertSee('Official F1 2025 Team Liveries');
+        $response->assertSee('Real Riders Ban Karet');
+        $response->assertSee('images/toys/post-4/1.webp');
+        $response->assertSee('images/toys/post-4/2.webp');
+        $response->assertSee('images/toys/post-4/3.webp');
         $response->assertDontSee('Beli Langsung di Shopee Official');
     }
 }

@@ -471,6 +471,165 @@ class PostService
                 'tags' => 'topproduk, kidstoys, collectibles, semuaproduk, katalogmainan',
             ],
         ],
+        [
+            'id' => 4,
+            'slug' => 'post-4',
+            'aliases' => ['4', 'post-4', 'post4', 'produk-4', 'hot-wheels-f1-2025', 'hot-wheels-premium-formula-1-2025-series'],
+            'title' => 'Hot Wheels Premium Formula 1 2025 Series - Mainan Mobil Balap',
+            'display_title' => 'Hot Wheels Premium F1 2025',
+            'subtitle' => 'Koleksi Diecast Hot Wheels Premium Formula 1 2025 Series Skala 1/64 Real Riders Ban Karet Metal Body Metal Chassis Lengkap Tim Red Bull Ferrari Mercedes McLaren Aston Martin',
+            'category_name' => 'Collectibles & Hobbies',
+            'category_slug' => 'collectibles',
+            'category_url' => 'https://toyspixels.com/collectibles',
+            'age' => '3+ / Semua Usia',
+            'type' => 'Diecast Premium 1/64',
+            'age_type' => '3+/Diecast Premium',
+            'price' => '135.920 - Rp 335.820',
+            'raw_price' => 135920,
+            'original_price' => 'Rp 199.900 - Rp 399.800',
+            'discount_badge' => 'DISKON 32% | OFFICIAL HOT WHEELS',
+            'rating' => '4.9',
+            'sold' => '809 Terjual',
+            'reviews_count' => '273',
+            'warranty' => '100% Original Hot Wheels',
+            'image' => 'images/toys/post-4/1.webp',
+            'thumbnail' => 'images/toys/post-4/1.webp',
+            'gallery' => [
+                'images/toys/post-4/1.webp',
+                'images/toys/post-4/2.webp',
+                'images/toys/post-4/3.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/7AfX0Dko0S',
+            'shopee_url' => 'https://s.shopee.co.id/7AfX0Dko0S',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'topproduk',
+            'tags' => [
+                'topproduk',
+                'kidstoys',
+                'collectibles',
+                'semuaproduk',
+                'katalogmainan',
+                'katalogteknologi',
+                'technology',
+                'gadget',
+                'semua',
+                'mainan',
+                'produkmainan',
+                'produkteknologi',
+            ],
+            'post_date' => '2026-11-28',
+            'summary' => 'Koleksi diecast resmi Hot Wheels Premium Formula 1 2025 Series skala 1/64 original Mattel. Dibuat dengan bodi metal diecast kokoh, sasis metal, livery tim balap F1 resmi (Red Bull, Ferrari, Mercedes-AMG, McLaren, Aston Martin, dll), serta ban karet Real Riders presisi tinggi.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-red-50/70 border border-red-200">
+            <h4 class="font-black text-red-600 text-sm flex items-center gap-2 mb-1.5">
+                <span>🏎️</span> Official F1 2025 Team Liveries
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Replika mobil balap Formula 1 musim 2025 berlisensi resmi tim-tim papan atas dunia: Red Bull Racing, Scuderia Ferrari HP, Mercedes-AMG Petronas, McLaren F1, Aston Martin, dan tim lainnya.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🛞</span> Real Riders Ban Karet &amp; Full Metal
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Konstruksi bodi metal diecast kokoh, sasis metal berbobot mantap khas Hot Wheels Premium, serta ban karet Real Riders compound balap dengan velg aero wheel cover otentik.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>🏁</span> Detail Aerodinamika Skala 1/64
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dilengkapi halo cockpit safety system, front wing dan rear wing presisi, floor diffuser, serta nomor pembalap resmi musim F1 2025 dalam skala kolektor 1/64.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🛡️</span> 100% Original Mattel Hot Wheels
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Jaminan produk original resmi Mattel buatan pabrik Thailand dalam kondisi baru gres, cat tampo tajam, dan kemasan blister card Hot Wheels Premium terawat.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>🏎️</span> Jajaran Tim &amp; Mobil Balap F1 2025 Series
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700">
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 list-disc list-inside">
+                <li><strong>Oracle Red Bull Racing:</strong> RB21 (#1 &amp; #22)</li>
+                <li><strong>Scuderia Ferrari HP:</strong> SF-25 (#16 &amp; #44)</li>
+                <li><strong>Mercedes-AMG Petronas:</strong> W16 (#12 &amp; #63)</li>
+                <li><strong>McLaren F1 Team:</strong> MCL39 (#4 &amp; #81)</li>
+                <li><strong>Aston Martin Aramco:</strong> AMR25 (#14 &amp; #18)</li>
+                <li><strong>BWT Alpine F1 Team:</strong> A525 (#10 &amp; #43)</li>
+                <li><strong>Williams Racing:</strong> FW47 (#55 &amp; #23)</li>
+                <li><strong>MoneyGram Haas F1:</strong> VF25 (#31 &amp; #87)</li>
+                <li><strong>Visa Cash App RB:</strong> VCARB02 (#6 &amp; #30)</li>
+                <li><strong>Stake F1 Kick Sauber:</strong> C45 (#27 &amp; #5)</li>
+            </ul>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Merek</span>
+                <span class="font-black text-slate-800">Hot Wheels (Mattel)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Seri Lini</span>
+                <span class="font-black text-slate-800">Premium F1 2025</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Skala</span>
+                <span class="font-black text-slate-800">1/64 (~7-8 cm)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Material</span>
+                <span class="font-black text-slate-800">Metal Body &amp; Sasis</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Jenis Ban</span>
+                <span class="font-black text-emerald-600">Real Riders Karet</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kondisi</span>
+                <span class="font-black text-slate-800">Baru (100% Original)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Asal Produk</span>
+                <span class="font-black text-slate-800">Thailand (Mattel)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Berat &amp; Dimensi</span>
+                <span class="font-black text-slate-800">300g (14x12x5 cm)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Tangerang</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Collectibles & Hobbies / Vehicle Model & Diecast',
+                'Judul' => 'Hot Wheels Premium Formula 1 2025 Series - Mainan Mobil Balap',
+                'Keterangan Judul' => 'Koleksi Diecast Hot Wheels Premium Formula 1 2025 Series Skala 1/64 Real Riders Ban Karet Metal Body Metal Chassis Lengkap Tim Red Bull Ferrari Mercedes McLaren Aston Martin',
+                'Harga' => 'Rp 135.920 - Rp 335.820',
+                'harga' => '135.920 - 335.820',
+                'Beli Langsung' => 'https://s.shopee.co.id/7AfX0Dko0S',
+                'beli langsung' => 'https://s.shopee.co.id/7AfX0Dko0S',
+                'tags' => 'topproduk, kidstoys, collectibles, semuaproduk, katalogmainan, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

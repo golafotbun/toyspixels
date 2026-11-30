@@ -980,6 +980,180 @@ class PostService
                 'tags' => 'topproduk, kidstoys, collectibles, gamespuzzles, semuaproduk, katalogmainan',
             ],
         ],
+        [
+            'id' => 7,
+            'slug' => 'post-7',
+            'aliases' => ['7', 'post-7', 'post7', 'produk-7', 'kartu-pokemon-360pcs', 'kartu-pokemon-booster-box', 'pokemon-tcg-booster-box', 'kartu-pokemon-koleksi'],
+            'title' => '360Pcs Kartu Pokemon TCG Booster Box Koleksi Kartu Pokemon Cards',
+            'display_title' => 'Kartu Pokemon Booster Box 360Pcs',
+            'subtitle' => 'Satu Kotak Booster Box Kartu Koleksi Pokemon TCG Isi 360 Kartu (36 Pack x 10 Kartu) Versi Bahasa Inggris Hologram Foil Beragam Seri Populer Siap Battle & Koleksi',
+            'category_name' => 'Games & Puzzles',
+            'category_slug' => 'gamespuzzles',
+            'category_url' => 'https://toyspixels.com/gamespuzzles',
+            'age' => '6+ / Semua Usia',
+            'type' => 'Trading Card Game',
+            'age_type' => '6+/Trading Card Game',
+            'price' => '112.400',
+            'raw_price' => 112400,
+            'original_price' => 'Rp 149.000',
+            'discount_badge' => 'POTONGAN 8% | BEST SELLER',
+            'rating' => '4.6',
+            'sold' => '2RB+ Terjual',
+            'reviews_count' => '385',
+            'warranty' => '100% Produk Baru & Segel Box',
+            'image' => 'images/toys/post-7/1.webp',
+            'thumbnail' => 'images/toys/post-7/1.webp',
+            'gallery' => [
+                'images/toys/post-7/1.webp',
+                'images/toys/post-7/2.webp',
+                'images/toys/post-7/3.webp',
+                'images/toys/post-7/4.webp',
+                'images/toys/post-7/5.webp',
+                'images/toys/post-7/6.webp',
+                'images/toys/post-7/7.webp',
+                'images/toys/post-7/8.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/7fbnfEhQMU',
+            'shopee_url' => 'https://s.shopee.co.id/7fbnfEhQMU',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'topproduk',
+            'tags' => [
+                'topproduk',
+                'top produk',
+                'kidstoys',
+                'collectibles',
+                'gamespuzzles',
+                'semuaproduk',
+                'katalogmainan',
+                'produkmainan',
+                'semua',
+                'mainan',
+            ],
+            'post_date' => '2026-12-01',
+            'summary' => 'Booster Box kartu Pokemon Trading Card Game (TCG) koleksi lengkap isi 360 kartu (36 booster pack, masing-masing berisi 10 kartu). Menampilkan kartu foil hologram mengkilap, karakter legendaris Pokemon, ukuran standar 8.8 x 6.3 cm dalam kondisi baru dan segel kotak utuh siap dimainkan bersama teman atau disimpan rapi dalam binder koleksi.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🃏</span> 360 Pcs Kartu Jumbo Booster Box
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Isi kotak sangat melimpah sebanyak 36 booster pack, di mana setiap pack berisi 10 kartu (total 360 kartu), memberikan kepuasan gacha unboxing maksimal.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>✨</span> Hologram Foil &amp; Artwork Tajam
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Menghadirkan kartu hologram berkilau dengan cetakan warna cerah beresolusi tinggi, menampilkan aneka Pokemon legendaris, VMAX, GX, dan Mega Evolution.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>⚔️</span> Siap Battle TCG &amp; Koleksi Binder
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Ukuran kartu standar TCG 8.8 x 6.3 cm yang pas dimasukkan ke sleeve kartu dan binder koleksi, seru dimainkan duel strategi bersama teman maupun keluarga.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>📦</span> Kemasan Sealed Box Baru Tersegel
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dikemas dalam kotak segel plastik pabrik yang rapi dan aman, menjamin keaslian paket kartu masih gres saat tiba di tangan Anda.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>🎁</span> Keunggulan Paket Kartu Pokemon 360 Pcs
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Variasi Seri Lengkap:</strong> Tersedia aneka pilihan seri populer seperti SUN, EVOL, DAR, BAT, SHI, Mega Evolution, dan Phantasmal Flames.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Media Belajar &amp; Sosialisasi:</strong> Melatih ketangkasan strategi, membaca teks bahasa Inggris interaktif, dan mempererat pertemanan.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Promo Diskon Bertingkat:</strong> Beli kombo lebih hemat dengan voucher toko potongan hingga 8% serta opsi paket diskon bundling.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kategori</span>
+                <span class="font-black text-slate-800">Trading Card Game (TCG)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Total Kartu</span>
+                <span class="font-black text-slate-800">360 Kartu (36 Pack)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Isi Per Pack</span>
+                <span class="font-black text-slate-800">10 Lembar Kartu</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Ukuran Kartu</span>
+                <span class="font-black text-slate-800">8.8 x 6.3 cm (Standar)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Bahasa</span>
+                <span class="font-black text-slate-800">Bahasa Inggris (English)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Finishing</span>
+                <span class="font-black text-emerald-600">Foil Holographic Shimmer</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kondisi</span>
+                <span class="font-black text-slate-800">Baru (Sealed Box)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Rekomendasi Usia</span>
+                <span class="font-black text-slate-800">6 Tahun ke Atas</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Toko Penjual</span>
+                <span class="font-black text-slate-800">miumiumall (Shopee)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Rating &amp; Ulasan</span>
+                <span class="font-black text-amber-600">⭐ 4.6 (385 Penilaian)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Jumlah Terjual</span>
+                <span class="font-black text-emerald-600">2RB+ Terjual</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kab. Tangerang</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Games & Puzzles / Mainan Kartu & Board Game',
+                'Judul' => '360Pcs Kartu Pokemon TCG Booster Box Koleksi Kartu Pokemon Cards',
+                'Keterangan Judul' => 'Satu Kotak Booster Box Kartu Koleksi Pokemon TCG Isi 360 Kartu (36 Pack x 10 Kartu) Versi Bahasa Inggris Hologram Foil Beragam Seri Populer Siap Battle & Koleksi',
+                'Harga' => 'Rp 112.400',
+                'harga' => '112.400',
+                'Beli Langsung' => 'https://s.shopee.co.id/7fbnfEhQMU',
+                'beli langsung' => 'https://s.shopee.co.id/7fbnfEhQMU',
+                'tags' => 'topproduk, kidstoys, collectibles, gamespuzzles, semuaproduk, katalogmainan',
+            ],
+        ],
     ];
 
     /**

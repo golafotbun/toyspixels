@@ -115,21 +115,26 @@ class PostDetailTest extends TestCase
         $this->assertEquals(6, $post6BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/6q2gdnN6ym', $post6BySlug['affiliate_url']);
 
-        $this->assertCount(6, PostService::filterByTag('topproduk'));
+        $post7BySlug = PostService::findBySlug('post-7');
+        $this->assertNotNull($post7BySlug);
+        $this->assertEquals(7, $post7BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/7fbnfEhQMU', $post7BySlug['affiliate_url']);
+
+        $this->assertCount(7, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
-        $this->assertCount(5, PostService::filterByTag('collectibles'));
-        $this->assertCount(2, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(6, PostService::filterByTag('semuaproduk'));
-        $this->assertCount(5, PostService::filterByTag('katalogmainan'));
+        $this->assertCount(6, PostService::filterByTag('collectibles'));
+        $this->assertCount(3, PostService::filterByTag('gamespuzzles'));
+        $this->assertCount(7, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(6, PostService::filterByTag('katalogmainan'));
         $this->assertCount(3, PostService::filterByTag('katalogteknologi'));
-        $this->assertCount(4, PostService::filterByTag('kidstoys'));
+        $this->assertCount(5, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
         $this->assertCount(1, PostService::filterByTag('gadgets'));
         $this->assertCount(1, PostService::filterByTag('gadgetswearables'));
     }
 
     /**
-     * Test /topproduk/post-1..post-6 redirects to /post/{slug}.
+     * Test /topproduk/post-1..post-7 redirects to /post/{slug}.
      */
     public function test_topproduk_links_directly_to_post_detail(): void
     {
@@ -151,6 +156,9 @@ class PostDetailTest extends TestCase
         $response6 = $this->get('/topproduk/post-6');
         $response6->assertRedirect('/post/post-6');
 
+        $response7 = $this->get('/topproduk/post-7');
+        $response7->assertRedirect('/post/post-7');
+
         $homeResponse = $this->get('/');
         $homeResponse->assertStatus(200);
         $homeContent = $homeResponse->getContent();
@@ -160,6 +168,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-5"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-6"', $homeContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-7"', $homeContent);
 
         $topResponse = $this->get('/topproduk');
         $topResponse->assertStatus(200);
@@ -170,6 +179,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-5"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-6"', $topContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-7"', $topContent);
     }
 
     /**
@@ -271,6 +281,26 @@ class PostDetailTest extends TestCase
         $response->assertSee('Full Articulation & Battle Action');
         $response->assertSee('images/toys/post-6/1.webp');
         $response->assertSee('images/toys/post-6/5.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+    }
+
+    /**
+     * Test Post 7 detail page loads correctly with all required elements.
+     */
+    public function test_post_7_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-7');
+        $response->assertStatus(200);
+        $response->assertSee('360Pcs Kartu Pokemon TCG Booster Box');
+        $response->assertSee('112.400');
+        $response->assertSee('https://s.shopee.co.id/7fbnfEhQMU');
+        $response->assertSee('385 Penilaian');
+        $response->assertSee('100% Produk Baru & Segel Box');
+        $response->assertSee('360 Pcs Kartu Jumbo Booster Box');
+        $response->assertSee('Hologram Foil & Artwork Tajam');
+        $response->assertSee('Siap Battle TCG & Koleksi Binder');
+        $response->assertSee('images/toys/post-7/1.webp');
+        $response->assertSee('images/toys/post-7/8.webp');
         $response->assertDontSee('Beli Langsung di Shopee Official');
     }
 }

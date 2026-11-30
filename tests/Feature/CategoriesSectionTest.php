@@ -150,6 +150,7 @@ class CategoriesSectionTest extends TestCase
         $response = $this->get('/kidstoys');
         $response->assertStatus(200);
         $response->assertSee('data-tag="kidstoys"', escape: false);
+        $response->assertSee('360Pcs Kartu Pokemon TCG Booster Box');
         $response->assertSee('Jurassic World Rebirth Distortus Rex');
         $response->assertSee('Snapzy Mobil RC Off Road 4WD');
         $response->assertSee('Bandai HGBF 1/144 Wing Zero Honoo');
@@ -159,6 +160,7 @@ class CategoriesSectionTest extends TestCase
         $response = $this->get('/collectibles');
         $response->assertStatus(200);
         $response->assertSee('data-tag="collectibles"', escape: false);
+        $response->assertSee('360Pcs Kartu Pokemon TCG Booster Box');
         $response->assertSee('Jurassic World Rebirth Distortus Rex');
         $response->assertSee('Snapzy Mobil RC Off Road 4WD');
         $response->assertSee('Bandai HGBF 1/144 Wing Zero Honoo');
@@ -168,6 +170,7 @@ class CategoriesSectionTest extends TestCase
         $response = $this->get('/gamespuzzles');
         $response->assertStatus(200);
         $response->assertSee('data-tag="gamespuzzles"', escape: false);
+        $response->assertSee('360Pcs Kartu Pokemon TCG Booster Box');
         $response->assertSee('Jurassic World Rebirth Distortus Rex');
 
         $response = $this->get('/outdoorrc');

@@ -219,122 +219,43 @@
 
                 <!-- Cards Container: 5 Hanging Polaroid Cards along the Arc Curve -->
                 <div class="flex items-center justify-between gap-4 sm:gap-5 overflow-x-auto no-scrollbar py-6 px-4 md:px-2 md:overflow-visible">
+                    @php
+                        $heroTopFive = $posts->take(5)->values();
+                        $cardConfigs = [
+                            0 => ['rotate' => 'md:[transform:rotate(-6deg)_translateY(12px)]', 'badge' => '#1 TOP', 'badge_bg' => 'bg-[#1677d2]', 'border' => 'border-2 border-[#1677d2]/60'],
+                            1 => ['rotate' => 'md:[transform:rotate(-3deg)_translateY(28px)]', 'badge' => '#2 TOP', 'badge_bg' => 'bg-blue-600', 'border' => 'border border-slate-200/90'],
+                            2 => ['rotate' => 'md:[transform:rotate(0deg)_translateY(38px)]', 'badge' => '#3 TOP', 'badge_bg' => 'bg-emerald-600', 'border' => 'border border-slate-200/90'],
+                            3 => ['rotate' => 'md:[transform:rotate(3deg)_translateY(28px)]', 'badge' => '#4 TOP', 'badge_bg' => 'bg-purple-600', 'border' => 'border border-slate-200/90'],
+                            4 => ['rotate' => 'md:[transform:rotate(6deg)_translateY(12px)]', 'badge' => '#5 TOP', 'badge_bg' => 'bg-amber-600', 'border' => 'border border-slate-200/90'],
+                        ];
+                    @endphp
 
-                    <!-- CARD 1: Gundam Barbatos (Far Left - Tilted Left -6deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(-6deg)_translateY(12px)]">
-                        <!-- Clothespin / Clip -->
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-white/90 shadow-inner"></div>
+                    @foreach($heroTopFive as $hIdx => $hProd)
+                        @php
+                            $cfg = $cardConfigs[$hIdx] ?? $cardConfigs[0];
+                        @endphp
+                        <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative {{ $cfg['rotate'] }}">
+                            <!-- Clothespin / Clip -->
+                            <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
+                                <div class="w-2 h-2 rounded-full bg-white/90 shadow-inner"></div>
+                            </div>
+                            <!-- White Polaroid Frame -->
+                            <a href="{{ url('/post/' . $hProd['slug']) }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] {{ $cfg['border'] }} hover:border-[#1677d2] transition-colors text-left group">
+                                <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
+                                    <img src="{{ asset($hProd['thumbnail'] ?? $hProd['image']) }}" alt="{{ $hProd['title'] }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <span class="absolute top-2 left-2 {{ $cfg['badge_bg'] }} text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">{{ $cfg['badge'] }}</span>
+                                </div>
+                                <div class="mt-3 px-1">
+                                    <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight line-clamp-1" title="{{ $hProd['title'] }}">
+                                        {{ $hProd['display_title'] ?? \Illuminate\Support\Str::words($hProd['title'], 4, '') }}
+                                    </h3>
+                                    <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
+                                        {{ $hProd['subtitle'] ?? $hProd['summary'] ?? '' }}
+                                    </p>
+                                </div>
+                            </a>
                         </div>
-                        <!-- White Polaroid Frame -->
-                        <a href="{{ url('/post/gundam-barbatos') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/gundam.jpg') }}" alt="Gundam Barbatos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-[#1677d2] text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">#2 TOP</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight">
-                                    Gundam Barbatos
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Gunpla Master Grade 1/100
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 2: Tamiya Avante 4WD (Mid Left - Tilted Left -3deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(-3deg)_translateY(28px)]">
-                        <!-- Clothespin / Clip -->
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-white/90 shadow-inner"></div>
-                        </div>
-                        <!-- White Polaroid Frame -->
-                        <a href="{{ url('/post/tamiya-avante-4wd') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/tamiya.jpg') }}" alt="Tamiya Avante 4WD" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-blue-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">#3 TOP</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight">
-                                    Tamiya Avante 4WD
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Mini 4WD Sasis Aerodinamis
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 3: PlayStation 5 Slim (Center - Straight 0deg, hanging lowest) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(0deg)_translateY(38px)]">
-                        <!-- Clothespin / Clip -->
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-white/90 shadow-inner"></div>
-                        </div>
-                        <!-- White Polaroid Frame -->
-                        <a href="{{ url('/post/post-1') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_18px_40px_rgba(0,0,0,0.13)] border-2 border-[#1677d2]/60 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/playstation.jpg') }}" alt="PlayStation 5" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-[#1677d2] text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">#1 TOP</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight">
-                                    PlayStation 5
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Next-Gen Console 4K 120FPS
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 4: Pop Mart Labubu (Mid Right - Tilted Right +3deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(3deg)_translateY(28px)]">
-                        <!-- Clothespin / Clip -->
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-white/90 shadow-inner"></div>
-                        </div>
-                        <!-- White Polaroid Frame -->
-                        <a href="{{ url('/post/pop-mart-labubu') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/labubu.jpg') }}" alt="Pop Mart Labubu" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-pink-500 text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">#4 TOP</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight">
-                                    Pop Mart Labubu
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Vinyl Collectible Art Toy Hype
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- CARD 5: Hot Wheels GT-R R34 (Far Right - Tilted Right +6deg) -->
-                    <div class="shrink-0 w-52 sm:w-56 md:w-52 lg:w-56 hanging-card relative md:[transform:rotate(6deg)_translateY(12px)]">
-                        <!-- Clothespin / Clip -->
-                        <div class="absolute -top-4 sm:-top-5 left-1/2 -translate-x-1/2 w-5 sm:w-6 h-8 sm:h-9 bg-[#1677d2] rounded-md shadow-md flex items-center justify-center z-20 border border-blue-400">
-                            <div class="w-2 h-2 rounded-full bg-white/90 shadow-inner"></div>
-                        </div>
-                        <!-- White Polaroid Frame -->
-                        <a href="{{ url('/post/hot-wheels-gtr-r34') }}" class="block bg-white rounded-3xl p-3 sm:p-3.5 shadow-[0_15px_35px_rgba(0,0,0,0.1)] border border-slate-200/90 hover:border-[#1677d2] transition-colors text-left group">
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 relative">
-                                <img src="{{ asset('images/toys/hotwheels.jpg') }}" alt="Hot Wheels GT-R R34" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                <span class="absolute top-2 left-2 bg-red-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider shadow">#5 TOP</span>
-                            </div>
-                            <div class="mt-3 px-1">
-                                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 group-hover:text-[#1677d2] transition-colors leading-tight">
-                                    Hot Wheels GT-R R34
-                                </h3>
-                                <p class="text-[11px] sm:text-xs text-slate-500 mt-1 truncate">
-                                    Diecast Metal Real Riders Ban Karet
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
+                    @endforeach
                 </div>
 
             </div>

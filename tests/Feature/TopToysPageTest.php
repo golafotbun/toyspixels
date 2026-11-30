@@ -37,23 +37,28 @@ class TopToysPageTest extends TestCase
         $this->assertStringNotContainsString('-24%', $tahap3Html, 'Tahap 3 tidak boleh memiliki badge diskon');
         $this->assertStringNotContainsString('line-through', $tahap3Html, 'Tahap 3 tidak boleh memiliki harga coret');
 
-        // Verify #1 is the latest product (Post 4) with blue card, correct details & price
+        // Verify #1 is the latest product (Post 5) with blue card, correct details & price
         $this->assertStringContainsString('#1', $tahap3Html);
+        $this->assertStringContainsString('HUAWEI FreeBuds SE 5 MAX', $tahap3Html);
+        $this->assertStringContainsString('449.000', $tahap3Html);
+
+        // Verify #2 is Post 4 (Hot Wheels F1)
+        $this->assertStringContainsString('#2', $tahap3Html);
         $this->assertStringContainsString('Hot Wheels Premium F1 2025', $tahap3Html);
         $this->assertStringContainsString('135.920', $tahap3Html);
 
-        // Verify #2 is Post 3 (Wing Zero)
-        $this->assertStringContainsString('#2', $tahap3Html);
+        // Verify #3 is Post 3 (Wing Zero)
+        $this->assertStringContainsString('#3', $tahap3Html);
         $this->assertStringContainsString('Bandai HGBF Wing Zero Honoo', $tahap3Html);
         $this->assertStringContainsString('Rp 888.888', $tahap3Html);
 
-        // Verify #3 is Post 2 (Snapzy)
-        $this->assertStringContainsString('#3', $tahap3Html);
+        // Verify #4 is Post 2 (Snapzy)
+        $this->assertStringContainsString('#4', $tahap3Html);
         $this->assertStringContainsString('Snapzy Mobil RC Off Road', $tahap3Html);
         $this->assertStringContainsString('Rp 212.000', $tahap3Html);
 
-        // Verify #4 is Post 1 (PS5)
-        $this->assertStringContainsString('#4', $tahap3Html);
+        // Verify #5 is Post 1 (PS5)
+        $this->assertStringContainsString('#5', $tahap3Html);
         $this->assertStringContainsString('SONY PS5 Playstation 5', $tahap3Html);
         $this->assertStringContainsString('Rp 14.630.000', $tahap3Html);
 
@@ -64,9 +69,9 @@ class TopToysPageTest extends TestCase
         $this->assertStringContainsString('Gunpla Master 1/100 dengan artikulasi dinamis dan detail mekanik', $tahap3Html);
         $this->assertStringContainsString('Rp 329.000', $tahap3Html);
 
-        // Verify 7 products exist and rank up to #7
+        // Verify 7 products exist and rank up to #7 (Tamiya Avante 4WD)
         $this->assertStringContainsString('#7', $tahap3Html);
-        $this->assertStringContainsString('PlayStation 5 Slim', $tahap3Html);
+        $this->assertStringContainsString('Tamiya Avante 4WD', $tahap3Html);
         // Ensure #8 is NOT in the homepage slider (as only top 7 are shown)
         $this->assertStringNotContainsString('#8', $tahap3Html);
     }
@@ -80,6 +85,7 @@ class TopToysPageTest extends TestCase
 
         $response->assertStatus(200);
         $response->assertSee('Top Produk');
+        $response->assertSee('HUAWEI FreeBuds SE 5 MAX');
         $response->assertSee('Hot Wheels Premium F1 2025');
         $response->assertSee('Bandai HGBF Wing Zero Honoo');
         $response->assertSee('Snapzy Mobil RC Off Road');

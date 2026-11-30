@@ -205,6 +205,8 @@ $aliases = [
     'outdoor-rc' => 'outdoorrc',
     'mobile-tablets' => 'mobiletablets',
     'gadgets-wearables' => 'gadgetswearables',
+    'gadgets' => 'gadgetswearables',
+    'gadget' => 'gadgetswearables',
     'computers-accessories' => 'computersaccessories',
     'gaming-entertainment' => 'gamingentertainment',
 ];

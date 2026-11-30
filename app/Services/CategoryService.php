@@ -429,7 +429,7 @@ class CategoryService
         'gadgetswearables' => [
             'slug' => 'gadgetswearables',
             'tag' => 'gadgetswearables',
-            'aliases' => ['gadgetswearables', 'gadgets-wearables'],
+            'aliases' => ['gadgetswearables', 'gadgets-wearables', 'gadgets', 'gadget'],
             'title' => 'Gadgets & Wearables',
             'group' => 'Gadget & Teknologi',
             'group_slug' => 'teknologi',

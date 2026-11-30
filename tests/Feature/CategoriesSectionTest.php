@@ -173,5 +173,10 @@ class CategoriesSectionTest extends TestCase
         $response->assertSee('data-tag="gamingentertainment"', escape: false);
         $response->assertSee('SONY PS5 Playstation 5');
         $response->assertDontSee('data-tag="kidstoys"', escape: false);
+
+        $response = $this->get('/gadgetswearables');
+        $response->assertStatus(200);
+        $response->assertSee('data-tag="gadgetswearables"', escape: false);
+        $response->assertSee('HUAWEI FreeBuds SE 5 MAX');
     }
 }

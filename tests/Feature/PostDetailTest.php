@@ -105,19 +105,26 @@ class PostDetailTest extends TestCase
         $this->assertEquals(4, $post4BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/7AfX0Dko0S', $post4BySlug['affiliate_url']);
 
-        $this->assertCount(4, PostService::filterByTag('topproduk'));
+        $post5BySlug = PostService::findBySlug('post-5');
+        $this->assertNotNull($post5BySlug);
+        $this->assertEquals(5, $post5BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/6fjGPnW3uz', $post5BySlug['affiliate_url']);
+
+        $this->assertCount(5, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
         $this->assertCount(4, PostService::filterByTag('collectibles'));
         $this->assertCount(1, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(4, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(5, PostService::filterByTag('semuaproduk'));
         $this->assertCount(4, PostService::filterByTag('katalogmainan'));
-        $this->assertCount(2, PostService::filterByTag('katalogteknologi'));
+        $this->assertCount(3, PostService::filterByTag('katalogteknologi'));
         $this->assertCount(3, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
+        $this->assertCount(1, PostService::filterByTag('gadgets'));
+        $this->assertCount(1, PostService::filterByTag('gadgetswearables'));
     }
 
     /**
-     * Test /topproduk/post-1, /topproduk/post-2, /topproduk/post-3, and /topproduk/post-4 redirects to /post/{slug}.
+     * Test /topproduk/post-1, /topproduk/post-2, /topproduk/post-3, /topproduk/post-4, and /topproduk/post-5 redirects to /post/{slug}.
      */
     public function test_topproduk_links_directly_to_post_detail(): void
     {
@@ -133,6 +140,9 @@ class PostDetailTest extends TestCase
         $response4 = $this->get('/topproduk/post-4');
         $response4->assertRedirect('/post/post-4');
 
+        $response5 = $this->get('/topproduk/post-5');
+        $response5->assertRedirect('/post/post-5');
+
         $homeResponse = $this->get('/');
         $homeResponse->assertStatus(200);
         $homeContent = $homeResponse->getContent();
@@ -140,6 +150,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-2"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-3"', $homeContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $homeContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-5"', $homeContent);
 
         $topResponse = $this->get('/topproduk');
         $topResponse->assertStatus(200);
@@ -148,6 +159,7 @@ class PostDetailTest extends TestCase
         $this->assertStringContainsString('href="http://localhost:8000/post/post-2"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-3"', $topContent);
         $this->assertStringContainsString('href="http://localhost:8000/post/post-4"', $topContent);
+        $this->assertStringContainsString('href="http://localhost:8000/post/post-5"', $topContent);
     }
 
     /**
@@ -209,6 +221,26 @@ class PostDetailTest extends TestCase
         $response->assertSee('images/toys/post-4/1.webp');
         $response->assertSee('images/toys/post-4/2.webp');
         $response->assertSee('images/toys/post-4/3.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+    }
+
+    /**
+     * Test Post 5 detail page loads correctly with all required elements.
+     */
+    public function test_post_5_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-5');
+        $response->assertStatus(200);
+        $response->assertSee('HUAWEI FreeBuds SE 5 MAX');
+        $response->assertSee('449.000');
+        $response->assertSee('https://s.shopee.co.id/6fjGPnW3uz');
+        $response->assertSee('1,2RB Penilaian');
+        $response->assertSee('Garansi Resmi Huawei 12 Bulan');
+        $response->assertSee('80 Jam Ultra-Long Battery Life');
+        $response->assertSee('52dB Active Noise Cancellation');
+        $response->assertSee('Hi-Res Wireless Audio');
+        $response->assertSee('images/toys/post-5/1.webp');
+        $response->assertSee('images/toys/post-5/8.webp');
         $response->assertDontSee('Beli Langsung di Shopee Official');
     }
 }

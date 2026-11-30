@@ -630,6 +630,185 @@ class PostService
                 'tags' => 'topproduk, kidstoys, collectibles, semuaproduk, katalogmainan, katalogteknologi',
             ],
         ],
+        [
+            'id' => 5,
+            'slug' => 'post-5',
+            'aliases' => ['5', 'post-5', 'post5', 'produk-5', 'huawei-freebuds-se-5-max', 'huawei-freebuds-se-5-max-tws', 'huawei-freebuds-se5-max'],
+            'title' => 'HUAWEI FreeBuds SE 5 MAX TWS | 80H Ultra-Long Battery | 52dB Active Noise Cancellation | Hi-Res & LDAC | IP55',
+            'display_title' => 'HUAWEI FreeBuds SE 5 MAX',
+            'subtitle' => 'TWS HUAWEI FreeBuds SE 5 MAX dengan Daya Tahan Baterai Hingga 80 Jam, 52dB Active Noise Cancellation, Hi-Res Audio & LDAC, AI Call Noise Reduction, serta Rating Tahan Air IP55',
+            'category_name' => 'Gadgets & Wearables',
+            'category_slug' => 'gadgetswearables',
+            'category_url' => 'https://toyspixels.com/gadgetswearables',
+            'age' => 'Semua Usia / Audio Gear',
+            'type' => 'TWS Earbuds ANC',
+            'age_type' => 'Audio Gear/TWS ANC',
+            'price' => '449.000',
+            'raw_price' => 449000,
+            'original_price' => 'Rp 529.000',
+            'discount_badge' => 'POTONGAN Rp40RB | HUAWEI OFFICIAL',
+            'rating' => '5.0',
+            'sold' => '3RB+ Terjual',
+            'reviews_count' => '1,2RB',
+            'warranty' => 'Garansi Resmi Huawei 12 Bulan',
+            'image' => 'images/toys/post-5/1.webp',
+            'thumbnail' => 'images/toys/post-5/1.webp',
+            'gallery' => [
+                'images/toys/post-5/1.webp',
+                'images/toys/post-5/2.webp',
+                'images/toys/post-5/3.webp',
+                'images/toys/post-5/4.webp',
+                'images/toys/post-5/5.webp',
+                'images/toys/post-5/6.webp',
+                'images/toys/post-5/7.webp',
+                'images/toys/post-5/8.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/6fjGPnW3uz',
+            'shopee_url' => 'https://s.shopee.co.id/6fjGPnW3uz',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'topproduk',
+            'tags' => [
+                'topproduk',
+                'top produk',
+                'gadgets',
+                'gadgetswearables',
+                'gadget',
+                'semuaproduk',
+                'katalogteknologi',
+                'technology',
+                'teknologi',
+                'produkteknologi',
+                'semua',
+            ],
+            'post_date' => '2026-11-29',
+            'summary' => 'HUAWEI FreeBuds SE 5 MAX TWS original Huawei Official Store dengan daya tahan baterai hingga 80 jam pemakaian, Active Noise Cancellation (ANC) peredam bising hingga 52 dB, sertifikasi audio Hi-Res Wireless dengan codec LDAC, rating tahan air dan debu IP55, serta dukungan garansi resmi Huawei 12 bulan.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>🔋</span> 80 Jam Ultra-Long Battery Life
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Daya tahan baterai super awet hingga 80 jam pemutaran total bersama casing pengisi daya. Dilengkapi fitur fast charging Type-C siap menemani aktivitas Anda sepanjang minggu tanpa khawatir kehabisan daya.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔇</span> 52dB Active Noise Cancellation
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Teknologi peredam bising aktif (ANC) cerdas hingga 52 dB yang efektif menyaring suara bising di transportasi umum, kafe, kantor, maupun area luar ruangan yang ramai secara instan.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🎵</span> Hi-Res Wireless Audio &amp; LDAC
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Kualitas suara fidelitas tinggi bersertifikasi Hi-Res Audio Wireless dengan dukungan codec LDAC resolusi tinggi untuk dentuman bass bertenaga, vokal jernih, dan treble detail tanpa distorsi.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🛡️</span> Garansi Resmi 12 Bulan &amp; Lost Worry Free
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Jaminan 100% Original Huawei Official Store dengan 12 bulan garansi produsen resmi, sertifikasi tahan air &amp; debu IP55, serta program Lost Worry Free diskon 50% penggantian unit earbud.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>🎁</span> Benefit &amp; Keunggulan Eksklusif Huawei Official
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>1 Tahun Lost Worry Free:</strong> Jika salah satu earbud hilang, Anda berhak membeli earbud pengganti resmi dengan diskon 50%.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>AI Call Noise Cancellation:</strong> Panggilan suara super jernih dengan algoritma AI yang memfilter kebisingan angin dan latar belakang.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Dual Device Connection:</strong> Sambungkan ke smartphone, tablet, atau laptop secara bersamaan dan beralih otomatis tanpa repot re-pairing.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Promo Cicilan 0%:</strong> Dukungan pembayaran fleksibel SPayLater hingga tenor 3 bulan dengan bunga 0%.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Merek</span>
+                <span class="font-black text-slate-800">HUAWEI</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Model</span>
+                <span class="font-black text-slate-800">FreeBuds SE 5 MAX</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Konektivitas</span>
+                <span class="font-black text-slate-800">Bluetooth 5.3 Wireless</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Fitur ANC</span>
+                <span class="font-black text-emerald-600">Active Noise (52 dB)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Codec Audio</span>
+                <span class="font-black text-slate-800">Hi-Res Audio &amp; LDAC</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Daya Baterai</span>
+                <span class="font-black text-emerald-600">Hingga 80 Jam Total</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Pilihan Warna</span>
+                <span class="font-black text-slate-800">MAX Aura / Chill / Clean</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Ketahanan Air</span>
+                <span class="font-black text-slate-800">IP55 Dust &amp; Water</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kompatibilitas</span>
+                <span class="font-black text-slate-800">Android, iOS, PC, Laptop</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Masa Garansi</span>
+                <span class="font-black text-slate-800">12 Bulan Produsen</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kondisi</span>
+                <span class="font-black text-slate-800">Baru (100% Original)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Tangerang</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Handphone & Aksesoris / Audio Handphone / Earphone, Headphone & Headset',
+                'Judul' => 'HUAWEI FreeBuds SE 5 MAX TWS | 80H Ultra-Long Battery | 52dB Active Noise Cancellation | Hi-Res & LDAC | IP55',
+                'Keterangan Judul' => 'TWS HUAWEI FreeBuds SE 5 MAX dengan Daya Tahan Baterai Hingga 80 Jam, 52dB Active Noise Cancellation, Hi-Res Audio & LDAC, AI Call Noise Reduction, serta Rating Tahan Air IP55',
+                'Harga' => 'Rp 449.000',
+                'harga' => '449.000',
+                'Beli Langsung' => 'https://s.shopee.co.id/6fjGPnW3uz',
+                'beli langsung' => 'https://s.shopee.co.id/6fjGPnW3uz',
+                'tags' => 'topproduk, gadgets, semuaproduk, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

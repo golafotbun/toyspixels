@@ -187,6 +187,7 @@ class CategoriesSectionTest extends TestCase
         $response = $this->get('/gadgetswearables');
         $response->assertStatus(200);
         $response->assertSee('data-tag="gadgetswearables"', escape: false);
+        $response->assertSee('FREE 3 Roll Printer Thermal Bluetooth 58mm');
         $response->assertSee('HUAWEI FreeBuds SE 5 MAX');
     }
 }

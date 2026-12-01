@@ -1155,6 +1155,177 @@ class PostService
                 'tags' => 'topproduk, kidstoys, collectibles, gamespuzzles, semuaproduk, katalogmainan',
             ],
         ],
+        [
+            'id' => 8,
+            'slug' => 'post-8',
+            'aliases' => ['8', 'post-8', 'post8', 'produk-8', 'printer-thermal-bluetooth-58mm', 'pos58b-thermal-printer', 'mini-printer-thermal-bluetooth', 'printer-bluetooth-58mm'],
+            'title' => 'FREE 3 Roll Printer Thermal Bluetooth 58mm Portable Mini POS58B USB & Wireless',
+            'display_title' => 'Printer Thermal Bluetooth 58mm POS58B',
+            'subtitle' => 'Mini Printer Thermal Kasir 58mm USB + Bluetooth Kompatibel Android, iOS & Windows, Gratis 3 Roll Kertas Thermal, Support Cash Drawer RJ11 & Semua Aplikasi POS/PPOB',
+            'category_name' => 'Gadgets & Wearables',
+            'category_slug' => 'gadgetswearables',
+            'category_url' => 'https://toyspixels.com/gadgetswearables',
+            'age' => 'Bisnis & Kasir',
+            'type' => 'Thermal Printer 58mm',
+            'age_type' => 'Bisnis & Kasir/Thermal Printer 58mm',
+            'price' => '84.000 - Rp 350.786',
+            'raw_price' => 84000,
+            'original_price' => 'Rp 144.000 - Rp 780.000',
+            'discount_badge' => 'DISKON 56% | FREE 3 ROLL',
+            'rating' => '4.9',
+            'sold' => '10RB+ Terjual',
+            'reviews_count' => '29,9RB',
+            'warranty' => 'Garansi Supplier 12 Bulan',
+            'image' => 'images/toys/post-8/1.webp',
+            'thumbnail' => 'images/toys/post-8/1.webp',
+            'gallery' => [
+                'images/toys/post-8/1.webp',
+                'images/toys/post-8/2.webp',
+                'images/toys/post-8/3.webp',
+                'images/toys/post-8/4.webp',
+                'images/toys/post-8/5.webp',
+                'images/toys/post-8/6.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/1W1BiPuKeM',
+            'shopee_url' => 'https://s.shopee.co.id/1W1BiPuKeM',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'produkteknologi',
+            'tags' => [
+                'gadgets',
+                'gadgetswearables',
+                'gadget',
+                'semuaproduk',
+                'katalogteknologi',
+                'technology',
+                'teknologi',
+                'produkteknologi',
+                'semua',
+            ],
+            'post_date' => '2026-12-02',
+            'summary' => 'Printer kasir thermal 58mm POS58B tanpa tinta dengan koneksi ganda USB + Bluetooth untuk Android, iOS, dan Windows. Bonus 3 roll kertas thermal, kecepatan cetak tinggi 90mm/s beresolusi 203 dpi, dilengkapi port RJ11 untuk laci uang (Cash Drawer), kompatibel dengan puluhan aplikasi POS & PPOB, serta garansi supplier 12 bulan.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>📡</span> Koneksi Ganda Bluetooth &amp; USB
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Mendukung cetak struk nirkabel langsung dari smartphone Android maupun iPhone (iOS) via Bluetooth (sandi default: 0000), serta koneksi stabil ke PC/laptop Windows melalui port USB.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>⚡</span> Cetak Cepat 90mm/s Tanpa Tinta
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Menggunakan teknologi Thermal Line Printing beresolusi 203 dpi dengan print head berperforma tinggi (usia cetak hingga 50 km), hemat biaya operasional tanpa perlu isi ulang tinta atau pita.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🧾</span> Bonus Gratis 3 Roll Kertas 58mm
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Siap langsung pakai untuk cetak struk belanja, resi, tiket, hingga barcode 1D &amp; 2D dengan lebar kertas 57,5 &plusmn; 0,5 mm dan bonus 3 roll kertas thermal dalam paket penjualan.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔌</span> Port RJ11 Cash Drawer &amp; POS/ESC
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dilengkapi colokan RJ11 (DC 9V/2A) untuk terhubung otomatis ke laci uang kasir (Cash Drawer) serta kompatibel dengan standar perintah cetak POS/ESC untuk bisnis retail, restoran, dan UMKM.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>📦</span> Kelengkapan Paket &amp; Catatan Pemakaian
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Isi Dalam Box:</strong> 1x Unit Printer Thermal POS58B, 1x Adaptor Listrik, 1x Kabel USB, 3x Roll Kertas Thermal 58mm, dan 1x User Manual.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Daya Listrik Langsung:</strong> Model POS58B ini tidak menggunakan baterai tanam sehingga harus dicolok listrik langsung (DC 9V/2A), ideal untuk meja kasir yang aktif sepanjang hari.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Kompatibel Puluhan Aplikasi Kasir &amp; PPOB:</strong> MokaPOS, Majoo, Pawoon, Olsera, Qasir, Gobiz, Kasir Pintar, Loyverse (Android), NutaPos, iPOS 4 &amp; 5, iReap POS, Mitra Shopee, BRILink, Payfazz, Fastpay, MPosPAY, dan aplikasi POS populer lainnya.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Model / Jenis</span>
+                <span class="font-black text-slate-800">POS58B Thermal Printer</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Metode Cetak</span>
+                <span class="font-black text-slate-800">Thermal Line (Tanpa Tinta)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kecepatan Cetak</span>
+                <span class="font-black text-emerald-600">90 mm/s (90 ppm)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Resolusi Cetak</span>
+                <span class="font-black text-slate-800">203 dpi (384 dots/line)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Ukuran Kertas</span>
+                <span class="font-black text-slate-800">58mm (Cetak Max 48mm)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Koneksi / Interface</span>
+                <span class="font-black text-slate-800">USB + Bluetooth + RJ11</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kompatibilitas OS</span>
+                <span class="font-black text-slate-800">Android, iOS &amp; Windows</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Daya &amp; Cash Drawer</span>
+                <span class="font-black text-slate-800">DC 9V / 2A (Direct Power)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dimensi &amp; Berat</span>
+                <span class="font-black text-slate-800">18.2 x 12.6 x 13.5 cm (580g)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Support Barcode</span>
+                <span class="font-black text-emerald-600">1D &amp; 2D (Borderless)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Masa Garansi</span>
+                <span class="font-black text-emerald-600">12 Bulan (Garansi Supplier)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Jakarta Barat</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Komputer & Aksesoris / Printer & Scanner / Printer Thermal & Barcode',
+                'Judul' => 'FREE 3 Roll Printer Thermal Bluetooth 58mm Portable Mini POS58B USB & Wireless',
+                'Keterangan Judul' => 'Mini Printer Thermal Kasir 58mm USB + Bluetooth Kompatibel Android, iOS & Windows, Gratis 3 Roll Kertas Thermal, Support Cash Drawer RJ11 & Semua Aplikasi POS/PPOB',
+                'Harga' => 'Rp 84.000 - Rp 350.786',
+                'harga' => '84.000 - Rp 350.786',
+                'Beli Langsung' => 'https://s.shopee.co.id/1W1BiPuKeM',
+                'beli langsung' => 'https://s.shopee.co.id/1W1BiPuKeM',
+                'tags' => 'gadgets, semuaproduk, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

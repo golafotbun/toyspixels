@@ -120,17 +120,22 @@ class PostDetailTest extends TestCase
         $this->assertEquals(7, $post7BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/7fbnfEhQMU', $post7BySlug['affiliate_url']);
 
+        $post8BySlug = PostService::findBySlug('post-8');
+        $this->assertNotNull($post8BySlug);
+        $this->assertEquals(8, $post8BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/1W1BiPuKeM', $post8BySlug['affiliate_url']);
+
         $this->assertCount(7, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
         $this->assertCount(6, PostService::filterByTag('collectibles'));
         $this->assertCount(3, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(7, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(8, PostService::filterByTag('semuaproduk'));
         $this->assertCount(6, PostService::filterByTag('katalogmainan'));
-        $this->assertCount(3, PostService::filterByTag('katalogteknologi'));
+        $this->assertCount(4, PostService::filterByTag('katalogteknologi'));
         $this->assertCount(5, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
-        $this->assertCount(1, PostService::filterByTag('gadgets'));
-        $this->assertCount(1, PostService::filterByTag('gadgetswearables'));
+        $this->assertCount(2, PostService::filterByTag('gadgets'));
+        $this->assertCount(2, PostService::filterByTag('gadgetswearables'));
     }
 
     /**
@@ -302,5 +307,30 @@ class PostDetailTest extends TestCase
         $response->assertSee('images/toys/post-7/1.webp');
         $response->assertSee('images/toys/post-7/8.webp');
         $response->assertDontSee('Beli Langsung di Shopee Official');
+    }
+
+    /**
+     * Test Post 8 detail page loads correctly with clean Post 1 layout and is excluded from Top Produk.
+     */
+    public function test_post_8_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-8');
+        $response->assertStatus(200);
+        $response->assertSee('FREE 3 Roll Printer Thermal Bluetooth 58mm');
+        $response->assertSee('84.000 - Rp 350.786');
+        $response->assertSee('https://s.shopee.co.id/1W1BiPuKeM');
+        $response->assertSee('29,9RB Penilaian');
+        $response->assertSee('Garansi Supplier 12 Bulan');
+        $response->assertSee('Koneksi Ganda Bluetooth');
+        $response->assertSee('Cetak Cepat 90mm/s Tanpa Tinta');
+        $response->assertSee('Port RJ11 Cash Drawer');
+        $response->assertSee('images/toys/post-8/1.webp');
+        $response->assertSee('images/toys/post-8/6.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+
+        // Ensure Post 8 is NOT included in /topproduk (Tag 1 was intentionally left empty)
+        $topResponse = $this->get('/topproduk');
+        $topResponse->assertStatus(200);
+        $topResponse->assertDontSee('/post/post-8');
     }
 }

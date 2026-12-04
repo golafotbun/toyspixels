@@ -184,9 +184,15 @@ class CategoriesSectionTest extends TestCase
         $response->assertSee('SONY PS5 Playstation 5');
         $response->assertDontSee('data-tag="kidstoys"', escape: false);
 
+        $response = $this->get('/mobiletablets');
+        $response->assertStatus(200);
+        $response->assertSee('data-tag="mobiletablets"', escape: false);
+        $response->assertSee('GOOJODOQ 5000mAh Mini Powerbank');
+
         $response = $this->get('/gadgetswearables');
         $response->assertStatus(200);
         $response->assertSee('data-tag="gadgetswearables"', escape: false);
+        $response->assertSee('GOOJODOQ 5000mAh Mini Powerbank');
         $response->assertSee('Bantal Pijat Leher Elektrik Travel-O');
         $response->assertSee('Osmo Pocket 3 DJ02 Pocket Gimbal Camera 4K HD');
         $response->assertSee('FREE 3 Roll Printer Thermal Bluetooth 58mm');

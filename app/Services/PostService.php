@@ -1674,6 +1674,182 @@ class PostService
                 'tags' => 'gadgets, semuaproduk, katalogteknologi',
             ],
         ],
+        [
+            'id' => 11,
+            'slug' => 'post-11',
+            'aliases' => ['11', 'post-11', 'post11', 'produk-11', 'goojodoq-5000mah-mini-powerbank', 'goojodoq-mini-powerbank', 'mini-powerbank-lightning-type-c'],
+            'title' => 'GOOJODOQ 5000mAh Mini Powerbank Colokan Ganda Lightning + Type-C Built-in Cable',
+            'display_title' => 'GOOJODOQ 5000mAh Mini Powerbank',
+            'subtitle' => 'Powerbank Mini Kapsul GOOJODOQ 5000mAh–10000mAh Colokan Lipat Ganda Lightning & Type-C untuk iPhone & Android, Layar LED Digital, Hidden Phone Stand, Tali Lanyard Kabel USB-A & Ringan 100g',
+            'category_name' => 'Mobile & Tablets',
+            'category_slug' => 'mobiletablets',
+            'category_url' => 'https://toyspixels.com/mobiletablets',
+            'age' => 'Mobile & Travel',
+            'type' => 'Mini Powerbank 5000mAh',
+            'age_type' => 'Mobile & Travel/Mini Powerbank 5000mAh',
+            'price' => '109.000 - Rp 129.000',
+            'raw_price' => 109000,
+            'original_price' => 'Rp 109.000 - Rp 160.000',
+            'discount_badge' => 'DISKON 19% | 100% ORIGINAL',
+            'rating' => '4.8',
+            'sold' => '10RB+ Terjual',
+            'reviews_count' => '4,5RB',
+            'warranty' => '15 Hari Pengembalian & Garansi 3 Bulan',
+            'image' => 'images/toys/post-11/1.webp',
+            'thumbnail' => 'images/toys/post-11/1.webp',
+            'gallery' => [
+                'images/toys/post-11/1.webp',
+                'images/toys/post-11/2.webp',
+                'images/toys/post-11/3.webp',
+                'images/toys/post-11/4.webp',
+                'images/toys/post-11/5.webp',
+                'images/toys/post-11/6.webp',
+                'images/toys/post-11/7.webp',
+                'images/toys/post-11/8.webp',
+                'images/toys/post-11/9.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/8KranvwnYP',
+            'shopee_url' => 'https://s.shopee.co.id/8KranvwnYP',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'produkteknologi',
+            'tags' => [
+                'mobiletablets',
+                'mobile-tablets',
+                'gadgets',
+                'gadgetswearables',
+                'gadget',
+                'semuaproduk',
+                'katalogteknologi',
+                'technology',
+                'teknologi',
+                'produkteknologi',
+                'semua',
+            ],
+            'post_date' => '2026-12-05',
+            'summary' => 'Powerbank mini kapsul GOOJODOQ berukuran saku (72x42x27mm, berat hanya 100g) dengan colokan lipat ganda Lightning & Type-C yang kompatibel untuk iPhone maupun Android tanpa repot kabel tambahan. Dilengkapi layar LED persentase baterai digital, hidden stand penyangga HP, kabel USB-A internal multifungsi sebagai tali lanyard, 2 input pengisian daya, serta aman dibawa ke kabin pesawat.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>🔌</span> Colokan Lipat Ganda Lightning &amp; Type-C
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dirancang dengan 2 konektor lipat bawaan (Lightning untuk iPhone/iPad &amp; Type-C untuk Android/tablet), tinggal colok langsung ke port HP tanpa perlu membawa kabel terpisah.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>📱</span> Hidden Stand &amp; Tali Lanyard TPU
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dilengkapi penyangga tersembunyi untuk menonton video secara horizontal maupun vertikal sambil mengisi daya, serta kabel TPU lentur yang berfungsi sebagai tali gantungan praktis.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔢</span> Layar LED Digital &amp; 2 Input Fleksibel
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Menampilkan sisa daya secara presisi dalam angka persentase di layar LED, didukung 2 opsi pengisian ulang melalui kabel USB-A bawaan maupun port input USB Type-C.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>✈️</span> Super Ringan 100g &amp; Aman Masuk Pesawat
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Ukuran mini seukuran lipstik (72 x 42 x 27 mm) dengan bobot hanya 100 gram, dilengkapi 6 sistem proteksi cerdas (anti overheat, korsleting, overcharge) yang memenuhi standar penerbangan.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>✨</span> Keunggulan &amp; Pilihan Varian GOOJODOQ Mini Powerbank
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Pilihan Kapasitas &amp; Warna Estetik:</strong> Tersedia versi <strong>5000mAh</strong> (AD4029 White, Black, Pink, Purple) serta opsi kapasitas lebih besar <strong>10000mAh</strong> (Pink, Black, White, Blue).</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>6 Lapis Proteksi Keamanan:</strong> Dilengkapi perlindungan overcharging, over-temperature, short circuit, overvoltage, over-discharge, dan overcurrent untuk keamanan baterai smartphone Anda.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Terlaris &amp; Jaminan Original:</strong> Terjual lebih dari 10RB+ unit dengan 4,5RB penilaian bintang 4.8, jaminan 100% original, 15 hari pengembalian, dan garansi supplier 3 bulan.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Merek &amp; Model</span>
+                <span class="font-black text-slate-800">GOOJODOQ (AD4029)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kapasitas Baterai</span>
+                <span class="font-black text-emerald-600">5000mAh / 10000mAh</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Konektor Output</span>
+                <span class="font-black text-slate-800">Lightning + Type-C (Lipat)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Port Input</span>
+                <span class="font-black text-slate-800">Kabel USB-A + Port Type-C</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Indikator Daya</span>
+                <span class="font-black text-emerald-600">Layar LED Digital (%)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Fitur Tambahan</span>
+                <span class="font-black text-slate-800">Hidden Stand + TPU Lanyard</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dimensi Unit</span>
+                <span class="font-black text-slate-800">72 x 42 x 27 mm (Saku)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Berat Produk</span>
+                <span class="font-black text-slate-800">100 gram (Ultra Ringan)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kompatibilitas</span>
+                <span class="font-black text-slate-800">iPhone, iPad &amp; Android</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Standar Kabin</span>
+                <span class="font-black text-emerald-600">Airline Friendly (Safe)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Masa Garansi</span>
+                <span class="font-black text-slate-800">3 Bulan (Garansi Supplier)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Surabaya</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Handphone & Aksesoris / Powerbank & Baterai / Powerbank',
+                'Judul' => 'GOOJODOQ 5000mAh Mini Powerbank Colokan Ganda Lightning + Type-C Built-in Cable',
+                'Keterangan Judul' => 'Powerbank Mini Kapsul GOOJODOQ 5000mAh–10000mAh Colokan Lipat Ganda Lightning & Type-C untuk iPhone & Android, Layar LED Digital, Hidden Phone Stand, Tali Lanyard Kabel USB-A & Ringan 100g',
+                'Harga' => 'Rp 109.000 - Rp 129.000',
+                'harga' => '109.000 - Rp 129.000',
+                'Beli Langsung' => 'https://s.shopee.co.id/8KranvwnYP',
+                'beli langsung' => 'https://s.shopee.co.id/8KranvwnYP',
+                'tags' => 'mobiletablets, gadgets, semuaproduk, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

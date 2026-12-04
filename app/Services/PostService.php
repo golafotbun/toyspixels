@@ -1326,6 +1326,180 @@ class PostService
                 'tags' => 'gadgets, semuaproduk, katalogteknologi',
             ],
         ],
+        [
+            'id' => 9,
+            'slug' => 'post-9',
+            'aliases' => ['9', 'post-9', 'post9', 'produk-9', 'osmo-pocket-3-dj02', 'dj02-pocket-gimbal-camera', 'pocket-gimbal-camera-4k'],
+            'title' => 'Osmo Pocket 3 DJ02 Pocket Gimbal Camera 4K HD 360° Rotating Lens Vlog Action Cam',
+            'display_title' => 'Osmo Pocket 3 DJ02 Pocket Gimbal 4K',
+            'subtitle' => 'Kamera Vlog Gimbal Saku DJ02 4K HD dengan Lensa Putar 360°, Layar Putar 2.0 Inci, Built-in Flash, Baterai 2000 mAh, Support MicroSD 128GB & Paket Mini Tripod Combo',
+            'category_name' => 'Gadgets & Wearables',
+            'category_slug' => 'gadgetswearables',
+            'category_url' => 'https://toyspixels.com/gadgetswearables',
+            'age' => 'Kreator & Vlog',
+            'type' => 'Pocket Gimbal Camera',
+            'age_type' => 'Kreator & Vlog/Pocket Gimbal Camera',
+            'price' => '732.493',
+            'raw_price' => 732493,
+            'original_price' => 'Rp 1.860.000',
+            'discount_badge' => 'DISKON 61% | CICILAN 0%',
+            'rating' => '3.8',
+            'sold' => '13 Terjual',
+            'reviews_count' => '9',
+            'warranty' => '15 Hari Pengembalian & Garansi 1 Tahun',
+            'image' => 'images/toys/post-9/1.webp',
+            'thumbnail' => 'images/toys/post-9/1.webp',
+            'gallery' => [
+                'images/toys/post-9/1.webp',
+                'images/toys/post-9/2.webp',
+                'images/toys/post-9/3.webp',
+                'images/toys/post-9/4.webp',
+                'images/toys/post-9/5.webp',
+                'images/toys/post-9/6.webp',
+                'images/toys/post-9/7.webp',
+                'images/toys/post-9/8.webp',
+                'images/toys/post-9/9.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/AKcf9qYRYS',
+            'shopee_url' => 'https://s.shopee.co.id/AKcf9qYRYS',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'produkteknologi',
+            'tags' => [
+                'gadgets',
+                'gadgetswearables',
+                'gadget',
+                'semuaproduk',
+                'katalogteknologi',
+                'technology',
+                'teknologi',
+                'produkteknologi',
+                'semua',
+            ],
+            'post_date' => '2026-12-03',
+            'summary' => 'Kamera vlog pocket gimbal portabel DJ02 dengan lensa putar 360°, layar putar 2.0 inci untuk mode horizontal maupun vertikal, perekaman video 4K HD (3840x2160) & 1080p, lampu flash bawaan, baterai besar 2000 mAh, Bluetooth 5.2, dukungan microSD hingga 128GB, serta paket lengkap dengan Mini Tripod dan Wrist Strap.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>🎥</span> Lensa Putar 360° &amp; Video 4K HD
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Lensa dapat diputar fleksibel 360° tanpa blind spot dengan fitur Constant Focus serta perekaman tajam resolusi 4K (3840×2160) dan 1080p dalam format MP4 (H.264/HEVC).
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>📱</span> Layar Putar 2.0 Inci &amp; Built-in Flash
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dilengkapi layar 2.0 inci yang dapat diputar cepat untuk framing vlog vertikal/horizontal serta lampu flash terintegrasi dan pilihan filter warna instan sekali klik.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔋</span> Baterai Jumbo 2000 mAh LiPo
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Kapasitas baterai internal 2000 mAh (10.01 Wh / 7.70 V) siap menemani sesi perekaman vlog panjang dan pengisian praktis lewat kabel USB Type-C to Type-C PD.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>💾</span> MicroSD hingga 128GB &amp; Bluetooth 5.2
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Mendukung kartu microSD berkecepatan tinggi hingga 128GB (rekomendasi SanDisk Extreme Pro V30 / Kingston Canvas Go!Plus) dengan koneksi Bluetooth 5.2 stabil.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>📦</span> Kelengkapan Paket Vlog Combo (Di Dalam Dus)
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Isi Paket Lengkap:</strong> 1x Unit Pocket Gimbal Camera DJ02, 1x Kabel Type-C to Type-C PD, 1x Mini Tripod, 1x Wrist Strap, dan 1x Quick Start Guide.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Desain Saku Ringkas &amp; Ringan:</strong> Dimensi kompak 134.3 × 35.5 × 35 mm dalam pilihan warna Black dan White, mudah dibawa bepergian untuk konten travel &amp; daily vlog.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Kemudahan Transaksi &amp; Proteksi:</strong> Mendukung cicilan 0% hingga 24x mulai Rp 30.521/bulan, jaminan 15 hari pengembalian, serta proteksi elektronik Shopee.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Model</span>
+                <span class="font-black text-slate-800">DJ02 Pocket Gimbal 3</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Layar</span>
+                <span class="font-black text-slate-800">2.0" Rotating Screen</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Resolusi Video</span>
+                <span class="font-black text-emerald-600">4K (3840×2160) &amp; 1080p</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Format Video</span>
+                <span class="font-black text-slate-800">MP4 (H.264 / HEVC)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Lensa &amp; Flash</span>
+                <span class="font-black text-slate-800">360° Rotating + Flash</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Konektivitas</span>
+                <span class="font-black text-slate-800">Bluetooth 5.2 &amp; USB-C</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Memori Eksternal</span>
+                <span class="font-black text-slate-800">MicroSD hingga 128 GB</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Baterai Internal</span>
+                <span class="font-black text-emerald-600">LiPo 2000 mAh (10.01 Wh)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dimensi Unit</span>
+                <span class="font-black text-slate-800">134.3 × 35.5 × 35 mm</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Varian Warna</span>
+                <span class="font-black text-slate-800">Black &amp; White</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Berat Paket</span>
+                <span class="font-black text-slate-800">750g (Set Bundle)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kab. Tangerang</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Fotografi / Kamera / Kamera Action',
+                'Judul' => 'Osmo Pocket 3 DJ02 Pocket Gimbal Camera 4K HD 360° Rotating Lens Vlog Action Cam',
+                'Keterangan Judul' => 'Kamera Vlog Gimbal Saku DJ02 4K HD dengan Lensa Putar 360°, Layar Putar 2.0 Inci, Built-in Flash, Baterai 2000 mAh, Support MicroSD 128GB & Paket Mini Tripod Combo',
+                'Harga' => 'Rp 732.493',
+                'harga' => '732.493',
+                'Beli Langsung' => 'https://s.shopee.co.id/AKcf9qYRYS',
+                'beli langsung' => 'https://s.shopee.co.id/AKcf9qYRYS',
+                'tags' => 'gadgets, semuaproduk, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

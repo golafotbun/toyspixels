@@ -140,17 +140,22 @@ class PostDetailTest extends TestCase
         $this->assertEquals(11, $post11BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/8KranvwnYP', $post11BySlug['affiliate_url']);
 
+        $post12BySlug = PostService::findBySlug('post-12');
+        $this->assertNotNull($post12BySlug);
+        $this->assertEquals(12, $post12BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/2gDE4oLBTR', $post12BySlug['affiliate_url']);
+
         $this->assertCount(7, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
         $this->assertCount(6, PostService::filterByTag('collectibles'));
         $this->assertCount(3, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(11, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(12, PostService::filterByTag('semuaproduk'));
         $this->assertCount(6, PostService::filterByTag('katalogmainan'));
-        $this->assertCount(7, PostService::filterByTag('katalogteknologi'));
+        $this->assertCount(8, PostService::filterByTag('katalogteknologi'));
         $this->assertCount(5, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
-        $this->assertCount(5, PostService::filterByTag('gadgets'));
-        $this->assertCount(5, PostService::filterByTag('gadgetswearables'));
+        $this->assertCount(6, PostService::filterByTag('gadgets'));
+        $this->assertCount(6, PostService::filterByTag('gadgetswearables'));
         $this->assertCount(1, PostService::filterByTag('mobiletablets'));
     }
 
@@ -423,5 +428,30 @@ class PostDetailTest extends TestCase
         $topResponse = $this->get('/topproduk');
         $topResponse->assertStatus(200);
         $topResponse->assertDontSee('/post/post-11');
+    }
+
+    /**
+     * Test Post 12 detail page loads correctly with clean Post 1 layout and is excluded from Top Produk.
+     */
+    public function test_post_12_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-12');
+        $response->assertStatus(200);
+        $response->assertSee('GOOJODOQ GFS007 Mini Turbo Kipas Angin');
+        $response->assertSee('78.900 - Rp 259.000');
+        $response->assertSee('https://s.shopee.co.id/2gDE4oLBTR');
+        $response->assertSee('3,8RB Penilaian');
+        $response->assertSee('15 Hari Pengembalian');
+        $response->assertSee('Motor Brushless 20.000 RPM');
+        $response->assertSee('100 Level Pengaturan Kecepatan Presisi');
+        $response->assertSee('Baterai 4000mAh Tahan 2–12 Jam');
+        $response->assertSee('images/toys/post-12/1.webp');
+        $response->assertSee('images/toys/post-12/9.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+
+        // Ensure Post 12 is NOT included in /topproduk (Tag 1 was intentionally left empty)
+        $topResponse = $this->get('/topproduk');
+        $topResponse->assertStatus(200);
+        $topResponse->assertDontSee('/post/post-12');
     }
 }

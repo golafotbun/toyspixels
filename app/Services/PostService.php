@@ -1850,6 +1850,180 @@ class PostService
                 'tags' => 'mobiletablets, gadgets, semuaproduk, katalogteknologi',
             ],
         ],
+        [
+            'id' => 12,
+            'slug' => 'post-12',
+            'aliases' => ['12', 'post-12', 'post12', 'produk-12', 'goojodoq-gfs007-mini-turbo-fan', 'goojodoq-gfs007', 'kipas-angin-mini-turbo-goojodoq'],
+            'title' => 'GOOJODOQ GFS007 Mini Turbo Kipas Angin High Speed 20000RPM 100 Level',
+            'display_title' => 'GOOJODOQ GFS007 Mini Turbo Fan',
+            'subtitle' => 'Kipas Angin Genggam Mini Turbo GOOJODOQ GFS007 Motor Brushless 20.000 RPM Angin 9m/s, 100 Level Kecepatan, Layar LED Digital, Baterai 4000mAh Type-C & Tali Lanyard Outdoor',
+            'category_name' => 'Gadgets & Wearables',
+            'category_slug' => 'gadgetswearables',
+            'category_url' => 'https://toyspixels.com/gadgetswearables',
+            'age' => 'Outdoor & Travel',
+            'type' => 'Mini Turbo Fan 20000RPM',
+            'age_type' => 'Outdoor & Travel/Mini Turbo Fan 20000RPM',
+            'price' => '78.900 - Rp 259.000',
+            'raw_price' => 78900,
+            'original_price' => 'Rp 78.900 - Rp 550.000',
+            'discount_badge' => 'DISKON 60% | 100% ORIGINAL',
+            'rating' => '4.9',
+            'sold' => '10RB+ Terjual',
+            'reviews_count' => '3,8RB',
+            'warranty' => '15 Hari Pengembalian & Garansi 3 Bulan',
+            'image' => 'images/toys/post-12/1.webp',
+            'thumbnail' => 'images/toys/post-12/1.webp',
+            'gallery' => [
+                'images/toys/post-12/1.webp',
+                'images/toys/post-12/2.webp',
+                'images/toys/post-12/3.webp',
+                'images/toys/post-12/4.webp',
+                'images/toys/post-12/5.webp',
+                'images/toys/post-12/6.webp',
+                'images/toys/post-12/7.webp',
+                'images/toys/post-12/8.webp',
+                'images/toys/post-12/9.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/2gDE4oLBTR',
+            'shopee_url' => 'https://s.shopee.co.id/2gDE4oLBTR',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'produkteknologi',
+            'tags' => [
+                'gadgets',
+                'gadgetswearables',
+                'gadget',
+                'semuaproduk',
+                'katalogteknologi',
+                'technology',
+                'teknologi',
+                'produkteknologi',
+                'semua',
+            ],
+            'post_date' => '2026-12-06',
+            'summary' => 'Kipas angin mini turbo genggam & desktop GOOJODOQ GFS007 dengan motor brushless berkecepatan 20.000 RPM dan 5 bilah turbofan yang menghasilkan hembusan angin hingga 9m/s (10x lebih kuat). Dilengkapi pengaturan kecepatan 100 level presisi, layar LED digital penunjuk kecepatan & baterai, baterai 4000mAh tahan 2–12 jam dengan port Type-C, bodi ringkas 151g, serta tali lanyard praktis untuk aktivitas luar ruangan.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>💨</span> Motor Brushless 20.000 RPM &amp; Angin 9m/s
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Memadukan 5 bilah turbofan bersudut kemiringan tinggi dan motor brushless 20.000 RPM untuk hembusan udara terkonsentrasi hingga 9m/s — 10x lebih bertenaga dari kipas genggam biasa.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🎚️</span> 100 Level Pengaturan Kecepatan Presisi
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Sesuaikan embusan dari angin sepoi-sepoi hingga turbo kencang! Tekan singkat tombol +/- untuk melompat 20 level, atau tekan lama untuk penyesuaian stepless halus dari level 1 hingga 100.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔋</span> Baterai 4000mAh Tahan 2–12 Jam
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Pengisian penuh sekitar 2,5 jam melalui port USB Type-C universal (bisa dari powerbank, charger mobil, atau laptop) untuk pemakaian nonstop hingga 12 jam tergantung level kecepatan.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>📟</span> Layar LED Digital &amp; Desain Saku 151g
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Layar LED menampilkan level kecepatan dan sisa baterai secara real-time. Ukurannya lebih kecil dari ponsel (125 x 61 x 36 mm, berat 151g) lengkap dengan tali lanyard gantung leher.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>✨</span> Keunggulan &amp; Pilihan Varian GOOJODOQ GFS007
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Pilihan Warna Stylish &amp; Paket Bundling:</strong> Tersedia warna Black, Pink, Purple, White, Urban Silver (GFS007), varian baterai 4000mAh, serta paket bundling kombo 2 unit lebih hemat.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Siap Genggam &amp; Desktop:</strong> Nyaman digenggam lama tanpa pegal, bisa diletakkan di meja kerja/belajar, atau digantung di leher saat jogging, konser, dan traveling outdoor.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Best Seller &amp; Terjamin:</strong> Terjual 10RB+ unit dengan 3,8RB penilaian bintang 4.9, jaminan 100% original, COD-Cek Dulu, 15 hari pengembalian, serta bersertifikat SIRIM.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Merek &amp; Model</span>
+                <span class="font-black text-slate-800">GOOJODOQ GFS007</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Motor &amp; Kecepatan</span>
+                <span class="font-black text-emerald-600">Brushless 20.000 RPM</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kecepatan Angin</span>
+                <span class="font-black text-slate-800">Maksimal hingga 9 m/s</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Level Kecepatan</span>
+                <span class="font-black text-emerald-600">100 Level (Stepless)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Bilah Kipas</span>
+                <span class="font-black text-slate-800">5 Bilah Turbofan</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kapasitas Baterai</span>
+                <span class="font-black text-slate-800">4000 mAh (2–12 Jam)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Pengisian Daya</span>
+                <span class="font-black text-slate-800">USB Type-C (± 2,5 Jam)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Layar &amp; Aksesori</span>
+                <span class="font-black text-slate-800">LED Digital + Lanyard</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dimensi &amp; Berat</span>
+                <span class="font-black text-slate-800">125 x 61 x 36 mm (151g)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Sertifikasi</span>
+                <span class="font-black text-emerald-600">SIRIM Certified (Yes)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Masa Garansi</span>
+                <span class="font-black text-slate-800">3 Bulan</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Surabaya</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Handphone & Aksesoris / Handphone & Tablet Aksesoris / Kipas USB',
+                'Judul' => 'GOOJODOQ GFS007 Mini Turbo Kipas Angin High Speed 20000RPM 100 Level',
+                'Keterangan Judul' => 'Kipas Angin Genggam Mini Turbo GOOJODOQ GFS007 Motor Brushless 20.000 RPM Angin 9m/s, 100 Level Kecepatan, Layar LED Digital, Baterai 4000mAh Type-C & Tali Lanyard Outdoor',
+                'Harga' => 'Rp 78.900 - Rp 259.000',
+                'harga' => '78.900 - Rp 259.000',
+                'Beli Langsung' => 'https://s.shopee.co.id/2gDE4oLBTR',
+                'beli langsung' => 'https://s.shopee.co.id/2gDE4oLBTR',
+                'tags' => 'gadgets, semuaproduk, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

@@ -192,6 +192,7 @@ class CategoriesSectionTest extends TestCase
         $response = $this->get('/gadgetswearables');
         $response->assertStatus(200);
         $response->assertSee('data-tag="gadgetswearables"', escape: false);
+        $response->assertSee('GOOJODOQ GFS007 Mini Turbo Kipas Angin');
         $response->assertSee('GOOJODOQ 5000mAh Mini Powerbank');
         $response->assertSee('Bantal Pijat Leher Elektrik Travel-O');
         $response->assertSee('Osmo Pocket 3 DJ02 Pocket Gimbal Camera 4K HD');

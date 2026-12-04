@@ -263,55 +263,63 @@ class CatalogSectionTest extends TestCase
      */
     public function test_tahap_4_and_tahap_5_order_latest_updated_products_first(): void
     {
-        // 1. Verify KatalogService::all() puts Post 9 at index 0, followed by Post 8, 7, 6, 5, 4, 3, 2, 1
+        // 1. Verify KatalogService::all() puts Post 10 at index 0, followed by Post 9, 8, 7, 6, 5, 4, 3, 2, 1
         $all = \App\Services\KatalogService::all();
-        $this->assertEquals('post-9', $all->first()['slug']);
-        $this->assertEquals('post-8', $all->get(1)['slug']);
-        $this->assertEquals('post-7', $all->get(2)['slug']);
-        $this->assertEquals('post-6', $all->get(3)['slug']);
-        $this->assertEquals('post-5', $all->get(4)['slug']);
-        $this->assertEquals('post-4', $all->get(5)['slug']);
-        $this->assertEquals('post-3', $all->get(6)['slug']);
-        $this->assertEquals('post-2', $all->get(7)['slug']);
-        $this->assertEquals('post-1', $all->get(8)['slug']);
+        $this->assertEquals('post-10', $all->first()['slug']);
+        $this->assertEquals('post-9', $all->get(1)['slug']);
+        $this->assertEquals('post-8', $all->get(2)['slug']);
+        $this->assertEquals('post-7', $all->get(3)['slug']);
+        $this->assertEquals('post-6', $all->get(4)['slug']);
+        $this->assertEquals('post-5', $all->get(5)['slug']);
+        $this->assertEquals('post-4', $all->get(6)['slug']);
+        $this->assertEquals('post-3', $all->get(7)['slug']);
+        $this->assertEquals('post-2', $all->get(8)['slug']);
+        $this->assertEquals('post-1', $all->get(9)['slug']);
 
-        // 2. Verify /katalog and /semuaproduk display post-9 before older posts
+        // 2. Verify /katalog and /semuaproduk display post-10 before older posts
         $response = $this->get('/katalog');
         $response->assertStatus(200);
         $content = $response->getContent();
-        $pos9 = strpos($content, '/post/post-9');
-        $pos8 = strpos($content, '/post/post-8');
-        $pos7 = strpos($content, '/post/post-7');
-        $pos6 = strpos($content, '/post/post-6');
-        $pos1 = strpos($content, '/post/post-1');
+        $pos10 = strpos($content, '/post/post-10"');
+        $pos9 = strpos($content, '/post/post-9"');
+        $pos8 = strpos($content, '/post/post-8"');
+        $pos7 = strpos($content, '/post/post-7"');
+        $pos6 = strpos($content, '/post/post-6"');
+        $pos1 = strpos($content, '/post/post-1"');
+        $this->assertNotFalse($pos10);
         $this->assertNotFalse($pos9);
         $this->assertNotFalse($pos8);
         $this->assertNotFalse($pos7);
         $this->assertNotFalse($pos6);
         $this->assertNotFalse($pos1);
+        $this->assertLessThan($pos9, $pos10, 'post-10 should appear before post-9 in /katalog');
         $this->assertLessThan($pos8, $pos9, 'post-9 should appear before post-8 in /katalog');
         $this->assertLessThan($pos7, $pos8, 'post-8 should appear before post-7 in /katalog');
         $this->assertLessThan($pos6, $pos7, 'post-7 should appear before post-6 in /katalog');
         $this->assertLessThan($pos1, $pos6, 'post-6 should appear before post-1 in /katalog');
 
-        // 2b. Verify /katalogteknologi displays post-9 before post-8 and post-5
+        // 2b. Verify /katalogteknologi displays post-10 before post-9, post-8, and post-5
         $techResponse = $this->get('/katalogteknologi');
         $techResponse->assertStatus(200);
         $techContent = $techResponse->getContent();
+        $techPos10 = strpos($techContent, '/post/post-10');
         $techPos9 = strpos($techContent, '/post/post-9');
         $techPos8 = strpos($techContent, '/post/post-8');
         $techPos5 = strpos($techContent, '/post/post-5');
+        $this->assertNotFalse($techPos10);
         $this->assertNotFalse($techPos9);
         $this->assertNotFalse($techPos8);
         $this->assertNotFalse($techPos5);
+        $this->assertLessThan($techPos9, $techPos10, 'post-10 should appear before post-9 in /katalogteknologi');
         $this->assertLessThan($techPos8, $techPos9, 'post-9 should appear before post-8 in /katalogteknologi');
         $this->assertLessThan($techPos5, $techPos8, 'post-8 should appear before post-5 in /katalogteknologi');
 
         // 3. Verify Tahap 4 Category pages order newest first
         $gadgets = \App\Services\CategoryService::findBySlug('gadgetswearables');
-        $this->assertEquals('post-9', $gadgets['products'][0]['slug']);
-        $this->assertEquals('post-8', $gadgets['products'][1]['slug']);
-        $this->assertEquals('post-5', $gadgets['products'][2]['slug']);
+        $this->assertEquals('post-10', $gadgets['products'][0]['slug']);
+        $this->assertEquals('post-9', $gadgets['products'][1]['slug']);
+        $this->assertEquals('post-8', $gadgets['products'][2]['slug']);
+        $this->assertEquals('post-5', $gadgets['products'][3]['slug']);
 
         $collectibles = \App\Services\CategoryService::findBySlug('collectibles');
         $this->assertEquals('post-7', $collectibles['products'][0]['slug']);

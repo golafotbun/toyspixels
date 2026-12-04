@@ -257,8 +257,8 @@
                             @endforeach
                         </div>
 
-                        @if(!in_array($post['slug'] ?? '', ['post-1', 'post-2', 'post-3', 'post-4', 'post-5', 'post-6', 'post-7', 'post-8', 'post-9', 'post1', 'post2', 'post3', 'post4', 'post5', 'post6', 'post7', 'post8', 'post9']))
-                        <!-- Spesifikasi Ringkas untuk Produk Lainnya (Post 1-9 sudah dihilangkan) -->
+                        @if(!in_array($post['slug'] ?? '', ['post-1', 'post-2', 'post-3', 'post-4', 'post-5', 'post-6', 'post-7', 'post-8', 'post-9', 'post-10', 'post1', 'post2', 'post3', 'post4', 'post5', 'post6', 'post7', 'post8', 'post9', 'post10']))
+                        <!-- Spesifikasi Ringkas untuk Produk Lainnya (Post 1-10 sudah dihilangkan) -->
                         <div class="mt-6 pt-5 border-t border-slate-100 text-xs font-mono space-y-2 text-slate-600">
                             <div class="flex items-start justify-between border-b border-slate-100 pb-1.5">
                                 <span class="text-slate-400 font-bold uppercase text-[10px]">Kategori:</span>
@@ -316,7 +316,7 @@
                     </div>
                 </div>
 
-                @if(!in_array($post['slug'] ?? '', ['post-1', 'post-2', 'post-3', 'post-4', 'post-5', 'post-6', 'post-7', 'post-8', 'post-9', 'post1', 'post2', 'post3', 'post4', 'post5', 'post6', 'post7', 'post8', 'post9']))
+                @if(!in_array($post['slug'] ?? '', ['post-1', 'post-2', 'post-3', 'post-4', 'post-5', 'post-6', 'post-7', 'post-8', 'post-9', 'post-10', 'post1', 'post2', 'post3', 'post4', 'post5', 'post6', 'post7', 'post8', 'post9', 'post10']))
                 <!-- Bottom Action Buttons for other posts -->
                 <div class="mt-10 pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <a href="{{ $post['affiliate_url'] }}" target="_blank" rel="noopener nofollow" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-[#EE4D2D] hover:bg-[#d83f21] text-white font-black text-xs sm:text-sm shadow-md transition-all text-center flex items-center justify-center gap-2">

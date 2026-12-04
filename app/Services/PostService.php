@@ -1500,6 +1500,180 @@ class PostService
                 'tags' => 'gadgets, semuaproduk, katalogteknologi',
             ],
         ],
+        [
+            'id' => 10,
+            'slug' => 'post-10',
+            'aliases' => ['10', 'post-10', 'post10', 'produk-10', 'bantal-pijat-leher-elektrik', 'bantal-pijat-travel-o', 'bantal-pijat-memory-foam'],
+            'title' => 'Bantal Pijat Leher Elektrik Travel-O Pemanas Memory Foam Rechargeable',
+            'display_title' => 'Bantal Pijat Leher Elektrik Travel-O',
+            'subtitle' => 'Bantal Pijat Leher Portable Travel-O dengan 3 Mode Pijat Rotasi 360°, Fungsi Pemanas Relaksasi, Busa Memory Foam Ergonomis & Baterai Rechargeable hingga 2000 mAh',
+            'category_name' => 'Gadgets & Wearables',
+            'category_slug' => 'gadgetswearables',
+            'category_url' => 'https://toyspixels.com/gadgetswearables',
+            'age' => 'Travel & Relaksasi',
+            'type' => 'Electric Neck Massager',
+            'age_type' => 'Travel & Relaksasi/Electric Neck Massager',
+            'price' => '450.200',
+            'raw_price' => 450200,
+            'original_price' => '',
+            'discount_badge' => 'BEBAS PENGEMBALIAN | RECHARGEABLE',
+            'rating' => '4.7',
+            'sold' => '47 Terjual',
+            'reviews_count' => '13',
+            'warranty' => 'Bebas Pengembalian & Lisensi K3L Resmi',
+            'image' => 'images/toys/post-10/1.webp',
+            'thumbnail' => 'images/toys/post-10/1.webp',
+            'gallery' => [
+                'images/toys/post-10/1.webp',
+                'images/toys/post-10/2.webp',
+                'images/toys/post-10/3.webp',
+                'images/toys/post-10/4.webp',
+                'images/toys/post-10/5.webp',
+                'images/toys/post-10/6.webp',
+                'images/toys/post-10/7.webp',
+                'images/toys/post-10/8.webp',
+                'images/toys/post-10/9.webp',
+            ],
+            'affiliate_url' => 'https://s.shopee.co.id/8fURC6FqTD',
+            'shopee_url' => 'https://s.shopee.co.id/8fURC6FqTD',
+            'tokopedia_url' => 'https://tokopedia.com',
+            'tag' => 'produkteknologi',
+            'tags' => [
+                'gadgets',
+                'gadgetswearables',
+                'gadget',
+                'semuaproduk',
+                'katalogteknologi',
+                'technology',
+                'teknologi',
+                'produkteknologi',
+                'semua',
+            ],
+            'post_date' => '2026-12-04',
+            'summary' => 'Bantal pijat leher elektrik Travel-O portabel dengan 3 pilihan mode pijat rotasi 360° dan fitur pemanas untuk meredakan pegal serta kaku di perjalanan maupun kantor. Menggunakan busa Memory Foam tebal ergonomis yang lembut dan tidak mudah kempis, baterai rechargeable 1200–2000 mAh via Micro USB, serta bersertifikat resmi K3L & MKG.',
+            'content' => '<div class="space-y-6 text-slate-700 leading-relaxed">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-4">
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200">
+            <h4 class="font-black text-[#1677d2] text-sm flex items-center gap-2 mb-1.5">
+                <span>💆</span> 3 Mode Pijat Rotasi 360° &amp; Pemanas
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Menghadirkan pijatan 3D dua arah (knead, pinch, catch) dengan 3 tingkat intensitas dari lembut hingga kuat serta fungsi pemanas untuk meredakan otot leher tegang dan kaku.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h4 class="font-black text-amber-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>☁️</span> Memory Foam Tebal &amp; Empuk
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Lapisan kain 95% Polyester + 5% Spandex berpadu dengan Memory Foam tebal yang mengikuti kontur leher secara otomatis dan kembali ke bentuk semula tanpa mudah kempis.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <h4 class="font-black text-emerald-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>🔋</span> Baterai Rechargeable hingga 2000 mAh
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Bebas kabel saat dipakai berkat baterai isi ulang kapasitas 2000 mAh (varian Brown) dan 1200 mAh (varian Gray &amp; Pink) dengan pengisian praktis lewat port Micro USB DC 5V.
+            </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200">
+            <h4 class="font-black text-purple-700 text-sm flex items-center gap-2 mb-1.5">
+                <span>✈️</span> Desain Ergonomis 360° Travel-Ready
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Dilengkapi penyangga penuh 360° dengan tali pengunci yang dapat diatur serta bobot ringan 462 gram, ideal digunakan di mobil, pesawat, kereta, maupun saat istirahat di kantor.
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>📦</span> Kelengkapan Paket &amp; Informasi Varian
+        </h3>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-2">
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Isi Dalam Box:</strong> 1x Bantal Pijat Leher Elektrik Travel-O, 1x Kabel Micro USB (panjang sekitar 50 cm), dan 1x Panduan Penggunaan.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Pilihan Warna &amp; Kapasitas Baterai:</strong> Varian <strong>Coklat (Brown)</strong> dibekali baterai 2000 mAh, sedangkan varian <strong>Gray</strong> dan <strong>Pink</strong> dibekali baterai 1200 mAh.</span>
+            </div>
+            <div class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Terdaftar Resmi &amp; Aman:</strong> Dilengkapi lisensi resmi No. K3L: 25-L-007665 dan No. MKG: IMKG.1189.05.2026 dengan durasi sesi pijat otomatis sekitar 15 menit.</span>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h3 class="text-lg font-black text-[#0B1A30] mb-3 flex items-center gap-2">
+            <span>⚙️</span> Spesifikasi Teknis Produk
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Model</span>
+                <span class="font-black text-slate-800">Travel-O U-Shaped Massager</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Mode Pijat</span>
+                <span class="font-black text-emerald-600">3 Mode + Fungsi Pemanas</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Material</span>
+                <span class="font-black text-slate-800">95% Polyester, 5% Spandex, Memory Foam</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Kapasitas Baterai</span>
+                <span class="font-black text-emerald-600">2000 mAh (Brown) / 1200 mAh</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Konsumsi Daya</span>
+                <span class="font-black text-slate-800">3.7 W (Input DC 5V)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Port Pengisian</span>
+                <span class="font-black text-slate-800">Micro USB (Kabel ±50 cm)</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Durasi Sesi Pijat</span>
+                <span class="font-black text-slate-800">± 15 Menit per Sesi</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dimensi Bantal</span>
+                <span class="font-black text-slate-800">250 x 230 x 110 mm</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Berat Bersih</span>
+                <span class="font-black text-slate-800">462 gram</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Varian Warna</span>
+                <span class="font-black text-slate-800">Gray, Coklat, Pink</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Lisensi Resmi</span>
+                <span class="font-black text-emerald-600">K3L 25-L-007665 / MKG</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="text-slate-400 block text-[10px] uppercase font-bold">Dikirim Dari</span>
+                <span class="font-black text-slate-800">Kota Jakarta Barat</span>
+            </div>
+        </div>
+    </div>
+</div>',
+            'specs' => [
+                'Kategori' => 'Kesehatan / Alat Kesehatan / Alat Pijat & Terapi',
+                'Judul' => 'Bantal Pijat Leher Elektrik Travel-O Pemanas Memory Foam Rechargeable',
+                'Keterangan Judul' => 'Bantal Pijat Leher Portable Travel-O dengan 3 Mode Pijat Rotasi 360°, Fungsi Pemanas Relaksasi, Busa Memory Foam Ergonomis & Baterai Rechargeable hingga 2000 mAh',
+                'Harga' => 'Rp 450.200',
+                'harga' => '450.200',
+                'Beli Langsung' => 'https://s.shopee.co.id/8fURC6FqTD',
+                'beli langsung' => 'https://s.shopee.co.id/8fURC6FqTD',
+                'tags' => 'gadgets, semuaproduk, katalogteknologi',
+            ],
+        ],
     ];
 
     /**

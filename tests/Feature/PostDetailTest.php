@@ -130,17 +130,22 @@ class PostDetailTest extends TestCase
         $this->assertEquals(9, $post9BySlug['id']);
         $this->assertEquals('https://s.shopee.co.id/AKcf9qYRYS', $post9BySlug['affiliate_url']);
 
+        $post10BySlug = PostService::findBySlug('post-10');
+        $this->assertNotNull($post10BySlug);
+        $this->assertEquals(10, $post10BySlug['id']);
+        $this->assertEquals('https://s.shopee.co.id/8fURC6FqTD', $post10BySlug['affiliate_url']);
+
         $this->assertCount(7, PostService::filterByTag('topproduk'));
         $this->assertCount(1, PostService::filterByTag('gaming'));
         $this->assertCount(6, PostService::filterByTag('collectibles'));
         $this->assertCount(3, PostService::filterByTag('gamespuzzles'));
-        $this->assertCount(9, PostService::filterByTag('semuaproduk'));
+        $this->assertCount(10, PostService::filterByTag('semuaproduk'));
         $this->assertCount(6, PostService::filterByTag('katalogmainan'));
-        $this->assertCount(5, PostService::filterByTag('katalogteknologi'));
+        $this->assertCount(6, PostService::filterByTag('katalogteknologi'));
         $this->assertCount(5, PostService::filterByTag('kidstoys'));
         $this->assertCount(1, PostService::filterByTag('outdoorrc'));
-        $this->assertCount(3, PostService::filterByTag('gadgets'));
-        $this->assertCount(3, PostService::filterByTag('gadgetswearables'));
+        $this->assertCount(4, PostService::filterByTag('gadgets'));
+        $this->assertCount(4, PostService::filterByTag('gadgetswearables'));
     }
 
     /**
@@ -362,5 +367,30 @@ class PostDetailTest extends TestCase
         $topResponse = $this->get('/topproduk');
         $topResponse->assertStatus(200);
         $topResponse->assertDontSee('/post/post-9');
+    }
+
+    /**
+     * Test Post 10 detail page loads correctly with clean Post 1 layout and is excluded from Top Produk.
+     */
+    public function test_post_10_detail_page_loads_cleanly(): void
+    {
+        $response = $this->get('/post/post-10');
+        $response->assertStatus(200);
+        $response->assertSee('Bantal Pijat Leher Elektrik Travel-O');
+        $response->assertSee('450.200');
+        $response->assertSee('https://s.shopee.co.id/8fURC6FqTD');
+        $response->assertSee('13 Penilaian');
+        $response->assertSee('Bebas Pengembalian');
+        $response->assertSee('3 Mode Pijat Rotasi 360°');
+        $response->assertSee('Memory Foam Tebal');
+        $response->assertSee('Baterai Rechargeable hingga 2000 mAh');
+        $response->assertSee('images/toys/post-10/1.webp');
+        $response->assertSee('images/toys/post-10/9.webp');
+        $response->assertDontSee('Beli Langsung di Shopee Official');
+
+        // Ensure Post 10 is NOT included in /topproduk (Tag 1 was intentionally left empty)
+        $topResponse = $this->get('/topproduk');
+        $topResponse->assertStatus(200);
+        $topResponse->assertDontSee('/post/post-10');
     }
 }
